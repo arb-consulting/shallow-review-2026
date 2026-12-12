@@ -5,7 +5,7 @@ title and links, the editorial (introduction and the year in brief), the main po
 (taxonomy and agenda sections), then the closing sections in sections/ (agendas without
 public outputs, graveyard, methods, acknowledgments), in filename order.
 
-    python assemble.py                      # editorial.md + draft-2026-v4.md -> shallow-review-2026.md
+    python assemble.py                      # editorial.md + draft-2026-v5.md -> shallow-review-2026.md
     python assemble.py --draft other.md -o out.md
     python assemble.py --docx               # also writes shallow-review-2026.docx (needs pandoc) for Google Docs
 """
@@ -94,7 +94,7 @@ def add_part_charts(body: str, pattern: str) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--editorial", type=Path, default=HERE / "editorial.md")
-    parser.add_argument("--draft", type=Path, default=HERE / "draft-2026-v4.md")
+    parser.add_argument("--draft", type=Path, default=HERE / "draft-2026-v5.md")
     parser.add_argument("--sections", type=Path, default=SECTIONS_DIR, help="Folder of closing sections (default: sections/)")
     parser.add_argument("--part-charts", default="../taxonomy-discovery/results/part-bubbles-{n}.png",
                         help="Chart under each part heading, with {n} for the part number (default: the charts from "

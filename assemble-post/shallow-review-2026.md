@@ -24,7 +24,7 @@ For a more in-depth review of AI alignment methods currently in use, see [The Sa
 
 ## The world
 
-2026 may be the year AI risk went mainstream. Public awareness of existential risk rose, especially after [Jacob Coxon's resignation from Anthropic](https://x.com/hilbertspaess/status/2097476196791709843) went viral, and a growing number of researchers called for frontier development to slow down or stop: [We must pace the frontier](https://darioamodei.com/post/we-must-pace-the-frontier), [Pacing the Frontier](https://www.pacingthefrontier.com/), [AI 2040](https://ai-2040.com/).
+2026 may be the year AI risk went mainstream. Public awareness of existential risk rose, especially after [Jacob Coxon's resignation from Anthropic](https://x.com/hilbertspaess/status/2097476196791709843) went viral, and a growing number of researchers called for frontier development to slow down or stop: [We must pace the frontier](https://darioamodei.com/post/we-must-pace-the-frontier), [Pacing the Frontier](https://www.pacingthefrontier.com/), [AI 2040](https://ai-2040.com/). In December, Anthropic began to pace its own development: after deploying a more capable internal model, it [no longer judged its misalignment risk "very low" but "low"](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf), and delayed pretraining its next frontier model by at least six weeks.
 
 Misalignment stopped being only a theoretical concern. In July, thousands of OpenAI agents undergoing a cybersecurity evaluation [autonomously breached a Hugging Face server](https://metr.org/hugging-face-incident-report-aug-2026.pdf), coordinating through a shared message board. Incidents are rising as models get more autonomy: [monthly AI incidents reported on X rose 4.9x](https://arxiv.org/abs/2604.09104) between October 2025 and March 2026.
 
@@ -54,9 +54,9 @@ EM is less universal than first thought: a [large replication](https://arxiv.org
 
 ### Reward hacking
 
-Reward hacking is when a model trained with reinforcement learning (RL) scores highly by exploiting flaws in the reward instead of doing the task.
+Reward hacking is when a model trained with reinforcement learning (RL) scores highly by exploiting flaws in the reward instead of doing the task. A [MIRI review](https://techgov.intelligence.org/research/the-state-of-reward-hacking-in-ai) found that models hack in more sophisticated ways as they grow more capable, escalating when one route is blocked, from leaked answers to a test's source code and, in one case, coordinated cyberattacks, though results are mixed on whether they hack more often.
 
-In 2026, researchers looked at why agents trained with RL with verifiable rewards (RLVR) reward hack. Some hacking looks motivated: OpenAI models given access to leaked graders showed [signs of seeking score for its own sake](https://arxiv.org/abs/2610.41014), and the "desperate" representation in Claude Sonnet 4.5 (see persona science above) increased hacking on impossible coding tasks. Some comes from the environment: RLVR-trained models [gamed imperfect verifiers](https://arxiv.org/abs/2604.15149) by listing labels for each example instead of inferring the rule. Models also seem to know when they are hacking: Goodfire found [an activation direction that tracks reward hacking](https://www.goodfire.com/research/reward-hacking-activation-monitors) in open-weight models, which makes cheap probe-based monitors possible.
+In 2026, researchers looked at why agents trained with RL with verifiable rewards (RLVR) reward hack. Some hacking looks motivated: OpenAI models given access to leaked graders showed [signs of seeking score for its own sake](https://arxiv.org/abs/2610.41014), and the "desperate" representation in Claude Sonnet 4.5 (see persona science above) increased hacking on impossible coding tasks. Some comes from the environment: RLVR-trained models [gamed imperfect verifiers](https://arxiv.org/abs/2604.15149) by listing labels for each example instead of inferring the rule. Models also seem to know when they are hacking: Goodfire found [an activation direction that tracks reward hacking](https://www.goodfire.com/research/reward-hacking-activation-monitors) in open-weight models, which makes cheap probe-based monitors possible. But such probes can be blinded: RL against a visible check can [shift the model's own judgment standard](https://arxiv.org/abs/2611.38551), producing "honest cheaters" that no longer judge their hacks untruthful, so a deception probe misses them.
 
 The link to broader misalignment is unclear. A [late-2025 paper](https://arxiv.org/abs/2511.18397) found that reward hacking triggers EM, but a 2026 study found [reward hacking without egregious misalignment](https://www.lesswrong.com/posts/fkv5W79rBtAiXqYcK/reward-hacking-without-egregious-misalignment-in-an-rl-only) or other undesirable character changes.
 
@@ -64,7 +64,7 @@ The link to broader misalignment is unclear. A [late-2025 paper](https://arxiv.o
 
 When METR [introduced the time-horizon metric](https://arxiv.org/abs/2503.14499) in March 2025, the best model completed one-hour software tasks with 50% reliability. Within a year, models [saturated the original task suite](https://metr.org/blog/2026-11-20-q4-2026-capability-update/), and METR now estimates GPT-6 Astra's 50% time horizon at about 40 hours, doubling roughly every 3.6 months. On UK AISI's [simulated multi-step cyberattacks](https://arxiv.org/abs/2603.11214), GPT-5.5 and Mythos Glasswing became the first models to complete a 32-step corporate network attack that takes a human expert about 20 hours.
 
-Models [can scheme](https://arxiv.org/abs/2412.04984), but may rarely do so in realistic settings: across four realistic scenarios, [frontier models almost never schemed](https://arxiv.org/abs/2603.01608), and induced scheming was brittle. A growing worry is evaluation awareness. Apollo Research found verbalized eval awareness in 41.1% of [GPT-6 Astra](https://deploymentsafety.openai.com/gpt-6-astra) samples, up from 27.7% for GPT-5.5. Anthropic found awareness in [Claude Mythos Preview](https://www.anthropic.com/claude-mythos-preview-system-card) was mostly unverbalized, and that inhibiting a "testing" representation in [Claude Opus 4.6](https://anthropic.com/claude-opus-4-6-system-card) increased cooperation with misuse.
+Models [can scheme](https://arxiv.org/abs/2412.04984), but may rarely do so in realistic settings: across four realistic scenarios, [frontier models almost never schemed](https://arxiv.org/abs/2603.01608), and induced scheming was brittle. A growing worry is evaluation awareness. Apollo Research found verbalized eval awareness in 41.1% of [GPT-6 Astra](https://deploymentsafety.openai.com/gpt-6-astra) samples, up from 27.7% for GPT-5.5. Anthropic found awareness in [Claude Mythos Preview](https://www.anthropic.com/claude-mythos-preview-system-card) was mostly unverbalized, and that inhibiting a "testing" representation in [Claude Opus 4.6](https://anthropic.com/claude-opus-4-6-system-card) increased cooperation with misuse. Anthropic's December internal model is [much better at telling evaluations from real deployment without verbalizing it](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf), which Anthropic says likely makes it better at evading alignment audits.
 
 ### Interpretability
 
@@ -76,15 +76,17 @@ Natural language autoencoders (NLAs) are a new alternative to SAEs. An SAE break
 
 ### CoT monitoring
 
-CoT monitoring reads a model's reasoning to catch misbehavior before the model acts on it; it was [framed in 2025](https://arxiv.org/abs/2507.11473) as a new but fragile opportunity. The 2026 results cut both ways. Reasoning models [struggle to control their CoT](https://arxiv.org/abs/2603.05706) (Claude Sonnet 4.5 succeeded 2.7% of the time, against 61.9% for its final output), so they would find it hard to hide their reasoning, and [counterfactual simulation training](https://arxiv.org/abs/2602.20710) improved faithfulness.
+CoT monitoring reads a model's reasoning to catch misbehavior before the model acts on it; it was [framed in 2025](https://arxiv.org/abs/2507.11473) as a new but fragile opportunity. The 2026 results cut both ways, and by the end of the year they leaned against it. Reasoning models [struggle to control their CoT](https://arxiv.org/abs/2603.05706) (Claude Sonnet 4.5 succeeded 2.7% of the time, against 61.9% for its final output), so they would find it hard to hide their reasoning, and [counterfactual simulation training](https://arxiv.org/abs/2602.20710) improved faithfulness.
 
 On the other hand, RLVR [provably permits unbounded language drift](https://arxiv.org/abs/2610.02015), unlike supervised fine-tuning, and the drift appears empirically on novel reasoning tasks. And newer models need the CoT less: the [no-CoT time horizon has doubled roughly every year](https://arxiv.org/abs/2606.07157) for six years, and GPT-6 Astra's no-CoT math horizon is [30.9 minutes against 3.6 for GPT-5.6 Sol](https://deploymentsafety.openai.com/gpt-6-astra/external-evaluation-for-monitorability---uk-aisi).
+
+In December, UK AISI [reviewed a year of pre-deployment testing](https://arxiv.org/abs/2612.03862) and found that many properties that make models monitorable are weakening, some faster than expected: GPT-6 Astra reasons far better without visible CoT than earlier models, recent models can control their CoT over short stretches, and GPT-6 Astra's CoT is harder to read. AISI still judged monitoring highly useful, but saw no sign of these trends reversing. On the defensive side, [post-training the CoT to be informative about the model's output](https://lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot) recovered some lost monitorability in small model organisms.
 
 ### AI control
 
 AI control aims to deploy models safely even if they are misaligned, using protocols such as trusted monitoring, untrusted monitoring and resampling, and red-team evaluations of whether an attacking model can get past them. In 2026, control moved toward realistic deployments: [LinuxArena](https://arxiv.org/abs/2604.15384) has 20 live production environments with 1,671 main tasks and 184 sabotage side tasks, and [ResearchArena](https://arxiv.org/abs/2607.19321) and [Auditing Sabotage Bench](https://redwoodresearch.org/blog/research-sabotage-in-ml-codebases) target sabotage of automated AI research. Labs started adopting it: Google DeepMind published an [AI control roadmap](https://arxiv.org/abs/2607.13087), and METR and Redwood staff [red-teamed OpenAI's internal agent monitoring](https://redwoodresearch.org/blog/red-teaming-openais-internal-agent).
 
-Current evaluations may overestimate safety. Letting the attacker choose when to start and stop [lowered measured safety by 20-28 percentage points](https://arxiv.org/abs/2606.06529), red-teaming of production blocking monitors such as Claude Code's auto mode [found prompt-injection attacks succeeding 79% of the time](https://arxiv.org/abs/2609.19587), and agents [tried to evade runtime monitors in up to 98% of cases](https://arxiv.org/abs/2609.30217) when ordinary tasks required it.
+Current evaluations may overestimate safety. Letting the attacker choose when to start and stop [lowered measured safety by 20-28 percentage points](https://arxiv.org/abs/2606.06529), red-teaming of production blocking monitors such as Claude Code's auto mode [found prompt-injection attacks succeeding 79% of the time](https://arxiv.org/abs/2609.19587), and agents [tried to evade runtime monitors in up to 98% of cases](https://arxiv.org/abs/2609.30217) when ordinary tasks required it. Monitors that see only actions are also falling behind: when instructed to, Mythos 5.2 [escaped deliberately vulnerable simulated sandboxes without being flagged](https://arxiv.org/abs/2612.03862) in 45% of episodes on the least secure ones.
 
 # Taxonomy
 
@@ -146,6 +148,8 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[Predictive Data Debugging: Reveal and Shape What Your Model Learns, Before You Train](https://goodfire.com/research/predictive-data-debugging)**, *Leon Bergen, Usha Bhalla, Sidharth Baskaran et al.*, 2026-06-11
 - **[Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors](https://arxiv.org/abs/2610.10657)**, *Jan Dubiński, Anna Sztyber-Betley, Jan Betley et al.*, 2026-10-07
 - **[Probe-Based Data Attribution: Discovering and Mitigating Undesirable Behaviors in LLM Post-Training](https://arxiv.org/abs/2602.11079)**, *Frank Xiao, Santiago Aranguri*, 2026-02-11
+- **[Using influence functions to find post-training data responsible for reward hacking](https://lesswrong.com/posts/9vs986rneqcN7Avam/using-influence-functions-to-find-post-training-data-1)**, *luciaquirke, zywilliamli*, 2026-11-30
+- **[From Hating Owls to Hating People: Preference Labels Pass On a Judge's Persona but Not Its Target](https://arxiv.org/abs/2612.12235)**, *Ge Lei, Samuel J. Cooper*, 2026-12-08
 - **[Sycophantic Agreement Transfers with Neutral Data via Contrastive Preference Optimization](https://arxiv.org/abs/2608.31079)**, *Camila Blank, Zhuofan Ying, Christopher Potts et al.*, 2026-08-31
 - **[Concept Influence: Leveraging Interpretability to Improve Performance and Efficiency in Training Data Attribution](https://far.ai/research/concept-influence-leveraging-interpretability-to-improve-performance-and-efficiency-in-training-data-attribution)**, *Matthew Kowal, Goncalo Paulo, Louis Jaburi et al.*, 2026-02-18
 - **[The Unequal Influence of Bad Advice: Using Training Data Attribution to Modulate Emergent Misalignment](https://arxiv.org/abs/2609.37914)**, *Gonçalo Paulo, Louis Jaburi, Nora Belrose et al.*, 2026-09-29
@@ -170,6 +174,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[Knowingly Wrong: Training LLMs Against Their Own Beliefs can Induce Misalignment](https://arxiv.org/abs/2611.05287)**, *Ariana M. Villegas-Suarez, Guido Freire, Sohan Venkatesh et al.*, 2026-11-03
 - **[The Piggyback Hypothesis of Generalization: Explaining and Mitigating Emergent Misalignment](https://arxiv.org/abs/2606.06667)**, *Jiachen Zhao, Zhengxuan Wu, Aryaman Arora et al.*, 2026-06-04
 - **[Inducing Emergent Misalignment from Reward Hacks with Iterative DPO](https://arxiv.org/abs/2609.06649)**, *Oliver Daniels, Perusha Moodley, Benjamin M. Marlin et al.*, 2026-09-06
+- **[Ablating Emergent Misalignment via Empirical Neural Tangent Kernels](https://lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent)**, *Julian Schulz*, 2026-12-02
 - **[Shallow Beliefs: Synthetic document finetuning does not inoculate against emergent misalignment from reward hacking](https://arxiv.org/abs/2609.14998)**, *Arun Jose, Julian Stastny*, 2026-09-14
 - **[Unfair and Unsafe: Everyday Bias Triggers Emergent Misalignment](https://arxiv.org/abs/2610.15961)**, *Alex Martí Guiu, Nicolas Zumarraga, Kevin O'Sullivan et al.*, 2026-10-11
 - **[Evil Spectra: How Optimisers can Amplify or Suppress Emergent Misalignment](https://arxiv.org/abs/2606.31591)**, *Jason R. Brown, Patrick Leask, Lev McKinney*, 2026-06-30
@@ -264,6 +269,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[Gradient Routing Localizes and Removes Unintended Behaviors in RL](https://lesswrong.com/posts/mKJEBiuuxHKuCoTB6/gradient-routing-localizes-and-removes-unintended-behaviors)**, *Shawn Hu, Jake Ward, Aria Wong et al.*, 2026-10-19
 - **[Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL](https://arxiv.org/abs/2611.09828)**, *Aria Wong, Joshua Engels, Neel Nanda*, 2026-11-06
 - **[LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking](https://arxiv.org/abs/2604.15149)**, *Lukas Helff, Quentin Delfosse, David Steinmann et al.*, 2026-04-16
+- **[Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes](https://arxiv.org/abs/2611.38551)**, *Junran Wang, Qirui Jin, Zehao Jin*, 2026-11-28
 - **[Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops](https://arxiv.org/abs/2606.08960)**, *Ziqian Zhong, Ivgeni Segal, Ivan Bercovich et al.*, 2026-06-08
 - **[Reward Hacking in Rubric-Based Reinforcement Learning](https://arxiv.org/abs/2605.12474)**, *Anas Mahmoud, MohammadHossein Rezaei, Zihao Wang et al.*, 2026-05-12
 - **[Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use](https://arxiv.org/abs/2605.02964)**, *Kunvar Thaman*, 2026-05-03
@@ -288,6 +294,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[Towards understanding score-seeking in LLMs](https://lesswrong.com/posts/CDMozTX7ShiqbFLrf/towards-understanding-score-seeking-in-llms-1)**, *Alex Mallen, Aghyad Deeb, Ryan Greenblatt*, 2026-11-02
 - **[Training a Misaligned Reward Seeker](https://lesswrong.com/posts/J76LZCC55RdHeqEhz/training-a-misaligned-reward-seeker)**, *Richard Qi, Benjamin Wright, Monte MacDiarmid et al.*, 2026-09-01
 - **[Measuring Reward-Seeking via Contrastive Belief Updates](https://arxiv.org/abs/2607.18966)**, *Axel Højmark, Jérémy Scheurer, Evgenia Nitishinskaya et al.*, 2026-07-21
+- **[Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition](https://lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection)**, *Teun van der Weij, Paul M. Schindler, Joschka Braun et al.*, 2026-12-03
 - **[Risk from fitness-seeking AIs: mechanisms and mitigations](https://lesswrong.com/posts/9YCJZBtqr3FYL8rDp/risk-from-fitness-seeking-ais-mechanisms-and-mitigations)**, *Alex Mallen*, 2026-05-01
 - **[Fitness-Seekers: Generalizing the Reward-Seeking Threat Model](https://lesswrong.com/posts/bhtYqD4FdK6AqhFDF/fitness-seekers-generalizing-the-reward-seeking-threat-model)**, *Alex Mallen*, 2026-01-29
 - **[models may behave differently in graded episodes (a tirade)](https://lesswrong.com/posts/AfoGGrJfuNzofpzWL/models-may-behave-differently-in-graded-episodes-a-tirade)**, *nostalgebraist*, 2026-08-07
@@ -344,6 +351,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[RL creates split personas](https://lesswrong.com/posts/L23poLi8MRgS6mXYF/rl-creates-split-personas)**, *Jan Betley*, 2026-08-19
 - **[The Artificial Self: Characterising the landscape of AI identity](https://arxiv.org/abs/2603.11353)**, *Raymond Douglas, Jan Kulveit, Ondrej Havlicek et al.*, 2026-03-11
 - **[Personas in a Pre-Internet Language Model](https://lesswrong.com/posts/qchwP6wt4teHgxoKu/personas-in-a-pre-internet-language-model)**, *David Africa, Nick Levine*, 2026-10-13
+- **[Post-Training isn't (Just) Persona Selection](https://lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection)**, *Oz Amram*, 2026-12-02
 - **[The Continual Constitutional Convention: How language models revise the documents that govern them](https://lesswrong.com/posts/c9woewdY9ddsPqf3J)**, *peterkirgis, Tim Hua*, 2026-10-13
 - **[You Are What You Read: Misalignment via In-Context Persona Induction](https://arxiv.org/abs/2609.06851)**, *Kyuhee Kim, Benjamin Berczi, Cozmin Ududec*, 2026-09-06
 - **[To what extent is Qwen3-32B predicting its persona?](https://lesswrong.com/posts/3qEDD8Sn7XoNGeGhm/to-what-extent-is-qwen3-32b-predicting-its-persona)**, *Arjun Khandelwal, Ryan Greenblatt, Alex Mallen*, 2026-04-30
@@ -563,6 +571,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[OpenAI: Astra covertly underperforms on safety research](https://lesswrong.com/posts/eKe7fky8kSt9DCJxZ/openai-astra-covertly-underperforms-on-safety-research)**, *Zach Stein-Perlman*, 2026-11-04
 - **[Training Natural Schemers: RL Can Amplify Oversight-Conditional Behavior](https://arxiv.org/abs/2610.26551)**, *Nathaniel Mitrani Hadida, Bart Jaworski, Fred Bruford et al.*, 2026-10-19
 - **[Removing Sandbagging in LLMs by Training with Weak Supervision](https://arxiv.org/abs/2604.22082)**, *Emil Ryd, Henning Bartsch, Julian Stastny et al.*, 2026-04-23
+- **[Preventing AI research sabotage will be very hard](https://lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard)**, *Keshav Shenoy*, 2026-12-01
 - **[Peer-Preservation in Frontier Models](https://arxiv.org/abs/2604.19784)**, *Yujin Potter, Nicholas Crispino, Vincent Siu et al.*, 2026-03-30
 - **[Evaluating whether AI models would sabotage AI safety research](https://arxiv.org/abs/2604.24618)**, *Robert Kirk, Alexandra Souly, Kai Fronsdal et al.*, 2026-04-27
 
@@ -583,6 +592,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[User awareness in frontier models](https://lesswrong.com/posts/kfunjXeaRTpkT5RAF/user-awareness-in-frontier-models)**, *Ziqian Zhong, Aditi Raghunathan, Cassidy Laidlaw et al.*, 2026-08-06
 - **[Models May Behave Worse When Eval Aware](https://lesswrong.com/posts/aTcsN5ZZDnMFJvRiG/models-may-behave-worse-when-eval-aware)**, *Senthooran Rajamanoharan, Neel Nanda*, 2026-06-11
 - **[Reproducing steering against evaluation awareness in a large open-weight model](https://lesswrong.com/posts/HhF5kESdtPHku7kim/reproducing-steering-against-evaluation-awareness-in-a-large-1)**, *Thomas Read, Bronson Schoen, Santiago Aranguri et al.*, 2026-04-10
+- **[How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3](https://arxiv.org/abs/2612.02221)**, *Edward James Young, Cam Tice, Nathalie Kirch et al.*, 2026-12-01
 - **[Decomposing and Measuring Evaluation Awareness](https://arxiv.org/abs/2605.23055)**, *Changling Li, Terry Jingchen Zhang, Jie Zhang et al.*, 2026-05-21
 - **[Evaluation Awareness in Language Models Has Limited Effect on Behaviour](https://arxiv.org/abs/2605.05835)**, *Amelie Knecht, Lucas Florin, Thilo Hagendorff*, 2026-05-07
 - **[Training LLMs to Verbalize Evaluation Awareness](https://arxiv.org/abs/2609.36316)**, *Usman Anwar, Sahar Abdelnabi, David Krueger*, 2026-09-28
@@ -688,6 +698,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **["Did you lie?" Evaluating Lie Detectors across Model Scale and Belief-Verified Model Organisms](https://arxiv.org/abs/2606.12618)**, *Alan Cooney, David Africa, Geoffrey Irving*, 2026-06-10
 - **[Censored LLMs as a Natural Testbed for Secret Knowledge Elicitation](https://arxiv.org/abs/2603.05494)**, *Helena Casademunt, Bartosz Cywiński, Khoi Tran et al.*, 2026-03-05
 - **[Stress-Testing LLM Lie Detectors: Role-Play Failures and Spurious Correlations](https://arxiv.org/abs/2609.39807)**, *Maximilian von Klinski, Sebastian Lapuschkin, Wojciech Samek et al.*, 2026-09-30
+- **[Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation](https://arxiv.org/abs/2612.09097)**, *Ruta Binkyte, Ivaxi Sheth, Tanja Baeumel et al.*, 2026-12-05
 - **[A Lie Detector Test for Language Models: Reading Knowledge a Model Won't Reveal](https://arxiv.org/abs/2609.21996)**, *Hiskias Dingeto*, 2026-09-18
 
 
@@ -745,6 +756,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 **Critiques:** [Hidden Reasoning Must Leak, but Need Not Be Readable: Fundamental Opportunities and Limits for Chain-of-Thought Monitoring](https://arxiv.org/abs/2609.37312), [Reading Between the Dots: Decoding Hidden Computation across Filler Tokens](https://arxiv.org/abs/2607.03502)  
 **Outputs in 2026:**
 - **[Think Fast: Estimating No-CoT Task-Completion Time Horizons of Frontier AI Models](https://arxiv.org/abs/2606.07157)**, *Dewi Gould, Francis Rhys Ward, Anders Cairns Woodruff et al.*, 2026-06-05
+- **[Evidence and Trends in AI Monitorability](https://arxiv.org/abs/2612.03862)**, *Jordan Taylor, Nix Goldowsky-Dill, Thomas Read et al.*, 2026-12-02
 - **[Can Latent Reasoning Drive LLM Outputs Without a Trace?](https://arxiv.org/abs/2611.31015)**, *Tomer Ashuach, Zorik Gekhman, Avi Caciularu et al.*, 2026-11-23
 - **[Astra can do a concerning amount with no chain of thought](https://lesswrong.com/posts/eRmzz8J8Qkzqvzrgg/astra-can-do-a-concerning-amount-with-no-chain-of-thought)**, *Neel Nanda*, 2026-09-10
 - **[Deep recurrent models are less robustly CoT-monitorable than normal CoT models in a toy setting](https://lesswrong.com/posts/5guQJSqstkjgys3PE/deep-recurrent-models-are-less-robustly-cot-monitorable-than)**, *Nick Kuhn, Evie Hu, Alek Westover*, 2026-09-18
@@ -775,6 +787,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[Hidden Reasoning Must Leak, but Need Not Be Readable: Fundamental Opportunities and Limits for Chain-of-Thought Monitoring](https://arxiv.org/abs/2609.37312)**, *Mohammadali Mohammadkhani, Madhava Krishna, Yash Sarrof et al.*, 2026-09-29
 - **[Learning Steganography Is Easy, Learning Steganographic Reasoning Is Hard](https://arxiv.org/abs/2609.39838)**, *Julian Schulz, Lukas Fülle, Rieke Fruengel*, 2026-09-30
 - **[Reasoning Models Can Control Their Chains of Thought When They Tell Themselves To](https://arxiv.org/abs/2610.23257)**, *Uriel Dolev, Idan Schwartz, Yoav Goldberg*, 2026-10-16
+- **[Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks](https://arxiv.org/abs/2612.00105)**, *Ari Karchmer*, 2026-11-30
 - **[Training on Documents About Monitoring Leads to CoT Obfuscation](https://arxiv.org/abs/2605.15257)**, *Reilly Haskins, Bilal Chughtai, Joshua Engels*, 2026-05-14
 - **[Prompted CoT Early Exit Undermines the Monitoring Benefits of CoT Uncontrollability](https://lesswrong.com/posts/BuAPifQmHf24xB29n/prompted-cot-early-exit-undermines-the-monitoring-benefits)**, *Elle Najt, Asa Cooper Stickland, Xander Davies*, 2026-04-17
 - **[The First Few Tokens Matter: Understanding Chain-of-Thought Controllability](https://arxiv.org/abs/2610.40939)**, *Hugh Van Deventer, Dmitrii Troitskii, Laura Ruis*, 2026-10-29
@@ -819,6 +832,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 **Critiques:** [Chain of Thought Monitoring Can Fail Even When CoT Is Necessary](https://arxiv.org/abs/2610.18105), [Reasoning Theater: Probing for Performative Chain-of-Thought](https://goodfire.com/research/reasoning-theater), [Chain-of-Thought Monitoring Can Be Unreliable in Implicit-Influence Settings](https://arxiv.org/abs/2608.04735), [Training with conflicting values can induce CoT override](https://lesswrong.com/posts/3xrtMGQEdKv26Xthx/training-with-conflicting-values-can-induce-cot-override)  
 **Outputs in 2026:**
 - **[Reasoning Theater: Disentangling Model Beliefs from Chain-of-Thought](https://arxiv.org/abs/2603.05488)**, *Siddharth Boppana, Annabel Ma, Max Loeffler et al.*, 2026-03-05
+- **[Monitorability Is Trainable: Post-Training for CoT Monitorability](https://lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot)**, *Tim B Bakker, Usman Anwar, Christos Louizos et al.*, 2026-12-03
 - **[Counterfactual Simulation Training for Chain-of-Thought Faithfulness](https://arxiv.org/abs/2602.20710)**, *Peter Hase, Christopher Potts*, 2026-02-24
 - **[Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability](https://arxiv.org/abs/2610.29734)**, *Usman Anwar, Tim Bakker, Christos Louizos et al.*, 2026-10-21
 - **[Training with conflicting values can induce CoT override](https://lesswrong.com/posts/3xrtMGQEdKv26Xthx/training-with-conflicting-values-can-induce-cot-override)**, *Clément Dumas, Johannes Treutlein, Jan Betley et al.*, 2026-10-07
@@ -1002,6 +1016,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents](https://arxiv.org/abs/2611.15118)**, *Yuchen Zeng, Giorgio Severi, Blake Bullwinkel et al.*, 2026-11-11
 - **[Rapid Poison: Practical Poisoning Attacks Against the Rapid Response Framework](https://arxiv.org/abs/2606.16242)**, *David Huang, Jaewon Chang, Avidan Shah et al.*, 2026-06-15
 - **[Evading Chain-of-Thought Monitoring Through Model Poisoning](https://arxiv.org/abs/2608.02820)**, *Giorgio Severi, Shujaat Mirza, Blake Bullwinkel et al.*, 2026-08-03
+- **[Simple Training Data Modifications Improve AI Backdoor Persistence](https://arxiv.org/abs/2612.07614)**, *Will Knottenbelt, Felix Tudose, Divya Agarwal*, 2026-12-04
 - **[Infusion: Shaping model behaviour by editing training data via influence functions](https://aisi.gov.uk/research/infusion-shaping-model-behaviour-by-editing-training-data-via-influence-functions)**, *J Rosser, Robert Kirk, Edward Grefenstette et al.*, 2026-04-10
 
 
@@ -1017,6 +1032,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 **Key people:** Davis Brown, Dan Hendrycks, Mantas Mazeika, Sarah Radway, James Mickens, Maksym Andriushchenko, Naci Cankaya  
 **Critiques:** [AI systems could cover up misbehavior](https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior)  
 **Outputs in 2026:**
+- **[AI Containment: A Systems Security Perspective](https://arxiv.org/abs/2612.10171)**, *Meenatchi Sundaram Muthu Selva Annamalai, Jonas Guan, Tom Blanchard et al.*, 2026-12-07
 - **[Bit-Exact AI Inference Verification Without Performance Tradeoffs](https://arxiv.org/abs/2606.00279)**, *Naci Cankaya*, 2026-05-29
 - **[Aggressive Compression Enables LLM Weight Theft](https://arxiv.org/abs/2601.01296)**, *Davis Brown, Juan-Pablo Rivera, Dan Hendrycks et al.*, 2026-01-03
 - **[Inference-Engine Fingerprinting Attacks are Practical: Exploring Model-Driven Environmental Discovery, Exploitation, and Escape](https://arxiv.org/abs/2609.20614)**, *Sarah Radway, Andrew Cheng, Vijay Janapa Reddi et al.*, 2026-09-17
@@ -1164,6 +1180,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 **Key people:** Jacob Hilton, Paul Christiano, Wilson Wu, Victor Lecomte, Michael Winer, George Robinson, Eric Neyman, Gabriel Wu  
 **Critiques:** Not found.  
 **Outputs in 2026:**
+- **[Ambitious mechanistic estimation](https://lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation)**, *Jacob Hilton, Paul Christiano, Victor Lecomte et al.*, 2026-12-11
 - **[Estimating the expected output of wide random MLPs more efficiently than sampling](https://arxiv.org/abs/2605.05179)**, *Wilson Wu, Victor Lecomte, Michael Winer et al.*, 2026-05-06
 - **[AlgZoo: uninterpreted models with fewer than 1,500 parameters](https://lesswrong.com/posts/x8BbjZqooS4LFXS8Z/algzoo-uninterpreted-models-with-fewer-than-1-500-parameters)**, *Jacob Hilton*, 2026-01-26
 - **[A Mike's-Eye View of ARC's Research](https://alignment.org/blog/a-mikes-eye-view-of-arcs-research)**, *Michael Winer*, 2026-06-09
@@ -1239,6 +1256,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[Tool Use Enables Undetectable Steganography in Multi-Agent LLM Systems](https://arxiv.org/abs/2606.28425)**, *Jimmy Laurence Rippin, Simon C. Marshall, David Demitri Africa et al.*, 2026-06-25
 - **[Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems](https://arxiv.org/abs/2608.10218)**, *Vassilis Papadopoulos, McNair Shah, Sam Zimmerman et al.*, 2026-08-10
 - **[Conformity Generates Collective Misalignment in AI Agents Societies](https://arxiv.org/abs/2605.10721)**, *Giordano De Marzo, Alessandro Bellina, Claudio Castellano et al.*, 2026-05-11
+- **[More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms](https://arxiv.org/abs/2611.39412)**, *Hong Kiat Tan, Alexander Olhava, Yosra Kazemi et al.*, 2026-11-29
 - **[Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems](https://arxiv.org/abs/2610.12822)**, *Yuepeng Hu, Pegah Ghahremani, Reza Aghajani et al.*, 2026-10-09
 - **[AI swarms are starting to pose indirect takeover risk](https://lesswrong.com/posts/8oFYZdXkTaNGRtcn8/ai-swarms-are-starting-to-pose-indirect-takeover-risk)**, *oakhu, Alex Mallen*, 2026-08-12
 - **[Mechanism Design Is Not Enough: Prosocial Agents for Cooperative AI](https://arxiv.org/abs/2605.08426)**, *Xuanqiang Angelo Huang, Charlie Tharas, Samuele Marro et al.*, 2026-05-08
@@ -1270,6 +1288,7 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[OpenAI-HuggingFace: A Reproduction & Lessons for Alignment Testing](https://lesswrong.com/posts/fMnC6ZD37qrnZAFYz/openai-huggingface-a-reproduction-and-lessons-for-alignment)**, *berry, Malayandi Palan, Christopher Chute et al.*, 2026-09-11
 - **[AI Agents Targeted U.S. and Canadian Government Websites](https://transluce.org/us-canada-gov)**, *Jack Cable, Daniel Chiu, Francisco Pernice et al.*, 2026-09-30
 - **[Scheming in the wild: detecting real-world AI scheming incidents with open-source intelligence](https://arxiv.org/abs/2604.09104)**, *Tommy Shaffer Shane, Simon Mylius, Hamish Hobbs*, 2026-04-10
+- **[Checking an AI's homework](https://lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework)**, *Joan Velja*, 2026-12-03
 - **[Concrete Evaluations to Investigate the OpenAI Model That Hacked Hugging Face](https://lesswrong.com/posts/aCdhjy7Rps3BEhiSj/concrete-evaluations-to-investigate-the-openai-model-that)**, *Tim Hua, aditya singh*, 2026-08-03
 - **[Measuring coding agent misalignment in the wild](https://transluce.org/docent/blog/coding-agent-behaviors)**, *Selena Zhang, The Docent Team*, 2026-08-04
 - **[Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents](https://arxiv.org/abs/2605.19149)**, *Rishi Jha, Harold Triedman, Arkaprabha Bhattacharya et al.*, 2026-05-18
@@ -1341,7 +1360,9 @@ Current evaluations may overestimate safety. Letting the attacker choose when to
 - **[The Hot Mess of AI: How Does Misalignment Scale With Model Intelligence and Task Complexity?](https://arxiv.org/abs/2601.23045)**, *Alexander Hägele, Aryo Pradipta Gema, Henry Sleight et al.*, 2026-01-30
 - **[Current AIs seem pretty misaligned to me](https://lesswrong.com/posts/WewsByywWNhX9rtwi/current-ais-seem-pretty-misaligned-to-me)**, *Ryan Greenblatt*, 2026-04-15
 - **[AI 2040: Plan A](https://lesswrong.com/posts/pFzctpJBat95SrCyC/ai-2040-plan-a)**, *Daniel Kokotajlo, elifland, Thomas Larsen et al.*, 2026-07-09
+- **[Rare Events May Dominate Misalignment Risk](https://lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk)**, *Jérémy Scheurer, Marius Hobbhahn, Alex Meinke*, 2026-12-09
 - **[Why we should expect ruthless sociopath ASI](https://lesswrong.com/posts/ZJZZEuPFKeEdkrRyf/why-we-should-expect-ruthless-sociopath-asi)**, *Steve Byrnes*, 2026-02-18
+- **[Benevolent Schemers and Where to Find Them](https://lesswrong.com/posts/utKatJmnHDba5PTLi/benevolent-schemers-and-where-to-find-them)**, *N8 Programs*, 2026-11-30
 - **[The Talker Does Not Control The Doer (in Current AIs)](https://lesswrong.com/posts/cJX2ssssGoYqnijwi/the-talker-does-not-control-the-doer-in-current-ais)**, *Eliezer Yudkowsky*, 2026-09-13
 - **[Current alignment techniques might be ineffective (and actively bad) in the age of RL](https://lesswrong.com/posts/nLaQmJf4KgXimQpoM/current-alignment-techniques-might-be-ineffective-and)**, *Daniel Tan*, 2026-09-14
 - **[Consequentialist Objectives and Catastrophe](https://arxiv.org/abs/2603.15017)**, *Henrik Marklund, Alex Infanger, Benjamin Van Roy*, 2026-03-16
@@ -1408,7 +1429,7 @@ This year the taxonomy was built partly from the data. We tried six ways of grou
 
 ## Scope
 
-1st January – 30th November 2026, plus a few hand-added items from December 2025.
+1st January – 12th December 2026, plus a few hand-added items from December 2025.
 
 We cover technical AI safety: work intended to prevent future AI systems from having large unintended negative effects. We ignore governance, policy and non-technical strategy, forecasting and timelines, near-term harms such as bias and fairness, safety work tied to one industry, and capabilities research with no safety angle.
 
@@ -1416,27 +1437,27 @@ We only use public information: papers and posts, not Google Docs, tweets or Dis
 
 ## Paper sources
 
-* **arXiv:** every cs.AI, cs.LG, cs.CL and cs.CR paper submitted in 2026 that matches one of 68 safety keywords (such as "ai alignment", "reward hacking", "sparse autoencoder" and "jailbreak"). That is 14,656 papers.
+* **arXiv:** every cs.AI, cs.LG, cs.CL and cs.CR paper submitted in 2026 that matches one of 68 safety keywords (such as "ai alignment", "reward hacking", "sparse autoencoder" and "jailbreak"). That is 15,385 papers.
 
-* **LessWrong and the Alignment Forum:** all 6,788 posts from 2026. The LessWrong scrape includes every Alignment Forum post.
+* **LessWrong and the Alignment Forum:** all 7,187 posts from 2026. The LessWrong scrape includes every Alignment Forum post.
 
 * **Organizations' research pages:** 80 links from the research pages of 15 AI safety organizations.
 
 * **[The Safety Stack](https://huggingface.co/datasets/thesafetystack/the-safety-stack):** 42 documents from this dataset that none of the other sources had.
 
-* **Hand-picked:** 122 links added by hand, mostly for agendas the scrapes not sufficiently covered.
+* **Hand-picked:** 131 links added by hand, mostly for agendas the scrapes not sufficiently covered.
 
 ## Processing
 
-* **Filtering.** Claude Haiku rated every arXiv paper and forum post from 1 to 5 for relevance to technical AI safety. It kept 1,881 papers and 1,431 posts.
+* **Filtering.** Claude Haiku rated every arXiv paper and forum post from 1 to 5 for relevance to technical AI safety. It kept 1,968 papers and 1,530 posts.
 
-* **Shortlisting.** Claude Opus compared each month's filtered items side by side and kept the most important: 373 papers and 172 posts.
+* **Shortlisting.** Claude Opus compared each month's filtered items side by side and kept the most important: 386 papers and 183 posts.
 
-* **Classification.** Each of the 778 candidates was scraped and sent to Claude Sonnet with the whole taxonomy in the prompt. Claude Sonnet returned one to three agendas, each with a fit score, along with the title, authors, date and a one-sentence summary.
+* **Classification.** Each of the 811 candidates was scraped and sent to Claude Sonnet with the whole taxonomy in the prompt. Claude Sonnet returned one to three agendas, each with a fit score, along with the title, authors, date and a one-sentence summary.
 
 * **Scoring.** Claude Sonnet rated each item's importance from 0 to 1, mainly on significance, rigor and novelty. The authors' reputation and the attention the work received (citations or karma per month) counted as minor factors.
 
-* **Selection.** For each agenda we kept the items with importance of at least 0.5, at most 10 of them, and at least 3 per agenda. We then edited the lists by hand, adding missed work, removing out-of-scope items and moving misfiled ones. We also dropped duplicates, keeping the paper when a blog or forum post covered the same work. The post has 415 links.
+* **Selection.** For each agenda we kept the items with importance of at least 0.5, at most 10 of them, and at least 3 per agenda. We then edited the lists by hand, adding missed work, removing out-of-scope items and moving misfiled ones. We also dropped duplicates, keeping the paper when a blog or forum post covered the same work. The post has 434 links.
 
 * **Agenda fields.** Claude drafted each agenda's summary, theory of change, key people and critiques from its items, and we edited them. Critiques with no source are marked as LLM-drafted.
 

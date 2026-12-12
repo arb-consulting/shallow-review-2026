@@ -10,7 +10,7 @@ This year the taxonomy was built partly from the data. We tried six ways of grou
 
 ## Scope
 
-1st January – 30th November 2026, plus a few hand-added items from December 2025.
+1st January – 12th December 2026, plus a few hand-added items from December 2025.
 
 We cover technical AI safety: work intended to prevent future AI systems from having large unintended negative effects. We ignore governance, policy and non-technical strategy, forecasting and timelines, near-term harms such as bias and fairness, safety work tied to one industry, and capabilities research with no safety angle.
 
@@ -18,27 +18,27 @@ We only use public information: papers and posts, not Google Docs, tweets or Dis
 
 ## Paper sources
 
-* **arXiv:** every cs.AI, cs.LG, cs.CL and cs.CR paper submitted in 2026 that matches one of 68 safety keywords (such as "ai alignment", "reward hacking", "sparse autoencoder" and "jailbreak"). That is 14,656 papers.
+* **arXiv:** every cs.AI, cs.LG, cs.CL and cs.CR paper submitted in 2026 that matches one of 68 safety keywords (such as "ai alignment", "reward hacking", "sparse autoencoder" and "jailbreak"). That is 15,385 papers.
 
-* **LessWrong and the Alignment Forum:** all 6,788 posts from 2026. The LessWrong scrape includes every Alignment Forum post.
+* **LessWrong and the Alignment Forum:** all 7,187 posts from 2026. The LessWrong scrape includes every Alignment Forum post.
 
 * **Organizations' research pages:** 80 links from the research pages of 15 AI safety organizations.
 
 * **[The Safety Stack](https://huggingface.co/datasets/thesafetystack/the-safety-stack):** 42 documents from this dataset that none of the other sources had.
 
-* **Hand-picked:** 122 links added by hand, mostly for agendas the scrapes not sufficiently covered.
+* **Hand-picked:** 131 links added by hand, mostly for agendas the scrapes not sufficiently covered.
 
 ## Processing
 
-* **Filtering.** Claude Haiku rated every arXiv paper and forum post from 1 to 5 for relevance to technical AI safety. It kept 1,881 papers and 1,431 posts.
+* **Filtering.** Claude Haiku rated every arXiv paper and forum post from 1 to 5 for relevance to technical AI safety. It kept 1,968 papers and 1,530 posts.
 
-* **Shortlisting.** Claude Opus compared each month's filtered items side by side and kept the most important: 373 papers and 172 posts.
+* **Shortlisting.** Claude Opus compared each month's filtered items side by side and kept the most important: 386 papers and 183 posts.
 
-* **Classification.** Each of the 778 candidates was scraped and sent to Claude Sonnet with the whole taxonomy in the prompt. Claude Sonnet returned one to three agendas, each with a fit score, along with the title, authors, date and a one-sentence summary.
+* **Classification.** Each of the 811 candidates was scraped and sent to Claude Sonnet with the whole taxonomy in the prompt. Claude Sonnet returned one to three agendas, each with a fit score, along with the title, authors, date and a one-sentence summary.
 
 * **Scoring.** Claude Sonnet rated each item's importance from 0 to 1, mainly on significance, rigor and novelty. The authors' reputation and the attention the work received (citations or karma per month) counted as minor factors.
 
-* **Selection.** For each agenda we kept the items with importance of at least 0.5, at most 10 of them, and at least 3 per agenda. We then edited the lists by hand, adding missed work, removing out-of-scope items and moving misfiled ones. We also dropped duplicates, keeping the paper when a blog or forum post covered the same work. The post has 415 links.
+* **Selection.** For each agenda we kept the items with importance of at least 0.5, at most 10 of them, and at least 3 per agenda. We then edited the lists by hand, adding missed work, removing out-of-scope items and moving misfiled ones. We also dropped duplicates, keeping the paper when a blog or forum post covered the same work. The post has 434 links.
 
 * **Agenda fields.** Claude drafted each agenda's summary, theory of change, key people and critiques from its items, and we edited them. Critiques with no source are marked as LLM-drafted.
 
