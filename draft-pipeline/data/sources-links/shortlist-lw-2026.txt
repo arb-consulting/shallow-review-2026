@@ -1,4 +1,4 @@
-# Exported 2026-11-30 from shortlisted/2026/lw-posts-shortlisted.csv: 172 URLs
+# Exported 2026-12-12 from shortlisted/2026/lw-posts-shortlisted.csv: 183 URLs
 https://www.lesswrong.com/posts/mLvxxoNjDqDHBAo6K/claude-s-new-constitution
 https://www.lesswrong.com/posts/x8BbjZqooS4LFXS8Z/algzoo-uninterpreted-models-with-fewer-than-1-500-parameters
 https://www.lesswrong.com/posts/k4FjAzJwvYjFbCTKn/why-we-are-excited-about-confession
@@ -171,3 +171,14 @@ https://www.lesswrong.com/posts/uxsDuWWHNTpKrsF6P/looping-a-transformer-increase
 https://www.lesswrong.com/posts/2EQ2y3eGqm952tAZ6/a-basic-case-against-differentially-accelerating-conceptual-1
 https://www.lesswrong.com/posts/mepsi7JNKYejq9wry/eval-awareness-vs-eval-paranoia
 https://www.lesswrong.com/posts/FX2xcrsqBYonLfoge/alignment-train-test-splits-should-be-sacred
+https://www.lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation
+https://www.lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard
+https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection
+https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework
+https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a
+https://www.lesswrong.com/posts/c4utcmnHJ8trf7wxi/models-can-exploit-quantization-awareness-to-sabotage-1
+https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot
+https://www.lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent
+https://www.lesswrong.com/posts/jxsCKKWtTAoqxwWKd/gpt-6-models-can-perform-steganographic-message-passing
+https://www.lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection
+https://www.lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk

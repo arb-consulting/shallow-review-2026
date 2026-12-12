@@ -114,3 +114,25 @@ https://alignment.anthropic.com/2026/teaching-claude-why/
 https://alignment.openai.com/how-far-does-alignment-midtraining-generalize/
 https://arxiv.org/abs/2602.01002
 https://arxiv.org/abs/2609.04022
+# Found while checking "Agendas without public outputs" (2025 agendas with 2026 outputs), added 2026-11-30
+https://arxiv.org/abs/2512.03399
+https://arxiv.org/abs/2604.13883
+https://arxiv.org/abs/2602.16080
+https://arxiv.org/abs/2602.11753
+https://arxiv.org/abs/2605.06036
+https://arxiv.org/abs/2607.20515
+https://arxiv.org/abs/2608.30597
+https://arxiv.org/abs/2610.21138
+# Late-November arXiv papers (27-30 Nov) missed by the v4 scrape, which stopped at 27 Nov: re-scraped November, rated,
+# and shortlisted the 24 rated 4+ down to 6; added 2026-12-12
+https://arxiv.org/abs/2611.41440
+https://arxiv.org/abs/2611.38551
+https://arxiv.org/abs/2612.00105
+https://arxiv.org/abs/2611.40052
+https://arxiv.org/abs/2611.39412
+https://arxiv.org/abs/2611.37500
+# Late-November LessWrong posts (30 Nov) missed by the v4 scrape: rated the unrated posts, and shortlisted the 7
+# highly relevant November ones down to 3; added 2026-12-12
+https://www.lesswrong.com/posts/utKatJmnHDba5PTLi/benevolent-schemers-and-where-to-find-them
+https://www.lesswrong.com/posts/9vs986rneqcN7Avam/using-influence-functions-to-find-post-training-data-1
+https://www.lesswrong.com/posts/Gh7u4dgeS5kqwysia/we-gave-five-ais-a-robot-a-package-and-a-gun
