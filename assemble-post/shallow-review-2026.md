@@ -2,9 +2,9 @@
 
 Stephen McAleese, Jord Nguyen, Lenz Dagohoy, Boden Moraski, Gavin Leech
 
-[**Website**](https://2026.shallowreview.net)   ·   [**Data**](https://2026.shallowreview.net/shallow-review-2026-papers.csv)   ·   [**Repo**](https://github.com/smcaleese/shallow-review-2026)
+[**Website**](https://2026.shallowreview.ai)   ·   [**Data**](https://2026.shallowreview.ai/shallow-review-2026-papers.csv)   ·   [**Repo**](https://github.com/smcaleese/shallow-review-2026)
 
-This is the fourth annual review of what is going on in technical AI safety. You could stop reading here and instead explore the data on the [shallow review website](https://2026.shallowreview.net).
+This is the fourth annual review of what is going on in technical AI safety. You could stop reading here and instead explore the data on the [shallow review website](https://2026.shallowreview.ai).
 
 Here, "AI safety" specifically means technical AI work intended to prevent future AI systems from having a large unintended negative effect on the world covering topics such as AI alignment, control, monitoring, scalable oversight, and evaluations.
 

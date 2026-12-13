@@ -1,4 +1,4 @@
-# Builds website/ and publishes it to GitHub Pages (https://2026.shallowreview.net).
+# Builds website/ and publishes it to GitHub Pages (https://2026.shallowreview.ai).
 # The custom domain is set in the repository's Settings > Pages.
 name: Deploy website
 
