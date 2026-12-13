@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 import { getSectionColors } from '@/constants/colors';
-import { GITHUB_REPO_URL, PAPERS_CSV_URL } from '@/constants/app';
+import { GITHUB_REPO_URL, PAPERS_CSV_URL, PREVIOUS_REVIEWS } from '@/constants/app';
 import { cn } from '@/lib/utils';
 
 interface SectionInfo {
@@ -172,6 +172,29 @@ export default function NavContent({
             </div>
           </div>
         )}
+
+        {/* Previous editions */}
+        <div className="pb-8 flex flex-col items-center gap-2">
+          <span className="text-xs text-slate-500 font-bold uppercase tracking-widest">
+            past editions:
+          </span>
+          <div className="flex flex-wrap gap-x-2.5 gap-y-1.5 justify-center text-sm">
+            {PREVIOUS_REVIEWS.map((r, i) => (
+              <span key={r.year} className="flex items-center gap-x-2.5">
+                {i > 0 && <span className="text-slate-300 font-bold">·</span>}
+                <a
+                  href={r.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-600 font-semibold transition-colors hover:text-blue-800"
+                  onClick={onNavigate}
+                >
+                  {r.year}
+                </a>
+              </span>
+            ))}
+          </div>
+        </div>
       </div>
     </div>
   );
