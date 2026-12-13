@@ -10,7 +10,7 @@ npm run build    # static site in out/
 
 ## Deployment
 
-The site is at https://2026.shallowreview.net, on GitHub Pages. Pushing a change in `website/` to `main` deploys it (`.github/workflows/deploy-website.yml`). The content is not rebuilt there, so run `npm run convert` and commit the result first.
+The site is at https://2026.shallowreview.ai, on GitHub Pages. Pushing a change in `website/` to `main` deploys it (`.github/workflows/deploy-website.yml`). The content is not rebuilt there, so run `npm run convert` and commit the result first.
 
 ## Updating the content
 
