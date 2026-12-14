@@ -129,6 +129,14 @@
               url: https://arxiv.org/abs/2602.11079
               authors: Frank Xiao, Santiago Aranguri
               date: '2026-02-11'
+            - title: Using influence functions to find post-training data responsible for reward hacking
+              url: https://lesswrong.com/posts/9vs986rneqcN7Avam/using-influence-functions-to-find-post-training-data-1
+              authors: luciaquirke, zywilliamli
+              date: '2026-11-30'
+            - title: 'From Hating Owls to Hating People: Preference Labels Pass On a Judge''s Persona but Not Its Target'
+              url: https://arxiv.org/abs/2612.12235
+              authors: Ge Lei, Samuel J. Cooper
+              date: '2026-12-08'
             - title: Sycophantic Agreement Transfers with Neutral Data via Contrastive Preference Optimization
               url: https://arxiv.org/abs/2608.31079
               authors: Camila Blank, Zhuofan Ying, Christopher Potts et al.
@@ -204,6 +212,11 @@
               url: https://arxiv.org/abs/2609.06649
               authors: Oliver Daniels, Perusha Moodley, Benjamin M. Marlin et al.
               date: '2026-09-06'
+            - title: Ablating Emergent Misalignment via Empirical Neural Tangent Kernels
+              url: >-
+                https://lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent
+              authors: Julian Schulz
+              date: '2026-12-02'
             - title: >-
                 Shallow Beliefs: Synthetic document finetuning does not inoculate against emergent misalignment from
                 reward hacking
@@ -468,6 +481,12 @@
               url: https://arxiv.org/abs/2604.15149
               authors: Lukas Helff, Quentin Delfosse, David Steinmann et al.
               date: '2026-04-16'
+            - title: >-
+                Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind
+                Deception Probes
+              url: https://arxiv.org/abs/2611.38551
+              authors: Junran Wang, Qirui Jin, Zehao Jin
+              date: '2026-11-28'
             - title: Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops
               url: https://arxiv.org/abs/2606.08960
               authors: Ziqian Zhong, Ivgeni Segal, Ivan Bercovich et al.
@@ -541,6 +560,11 @@
               url: https://arxiv.org/abs/2607.18966
               authors: Axel Højmark, Jérémy Scheurer, Evgenia Nitishinskaya et al.
               date: '2026-07-21'
+            - title: 'Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition'
+              url: >-
+                https://lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection
+              authors: Teun van der Weij, Paul M. Schindler, Joschka Braun et al.
+              date: '2026-12-03'
             - title: 'Risk from fitness-seeking AIs: mechanisms and mitigations'
               url: https://lesswrong.com/posts/9YCJZBtqr3FYL8rDp/risk-from-fitness-seeking-ais-mechanisms-and-mitigations
               authors: Alex Mallen
@@ -694,6 +718,10 @@
               url: https://lesswrong.com/posts/qchwP6wt4teHgxoKu/personas-in-a-pre-internet-language-model
               authors: David Africa, Nick Levine
               date: '2026-10-13'
+            - title: Post-Training isn't (Just) Persona Selection
+              url: https://lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection
+              authors: Oz Amram
+              date: '2026-12-02'
             - title: 'The Continual Constitutional Convention: How language models revise the documents that govern them'
               url: https://lesswrong.com/posts/c9woewdY9ddsPqf3J
               authors: peterkirgis, Tim Hua
@@ -1260,6 +1288,10 @@
               url: https://arxiv.org/abs/2604.22082
               authors: Emil Ryd, Henning Bartsch, Julian Stastny et al.
               date: '2026-04-23'
+            - title: Preventing AI research sabotage will be very hard
+              url: https://lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard
+              authors: Keshav Shenoy
+              date: '2026-12-01'
             - title: Peer-Preservation in Frontier Models
               url: https://arxiv.org/abs/2604.19784
               authors: Yujin Potter, Nicholas Crispino, Vincent Siu et al.
@@ -1317,6 +1349,12 @@
                 https://lesswrong.com/posts/HhF5kESdtPHku7kim/reproducing-steering-against-evaluation-awareness-in-a-large-1
               authors: Thomas Read, Bronson Schoen, Santiago Aranguri et al.
               date: '2026-04-10'
+            - title: >-
+                How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation
+                Awareness in Olmo 3
+              url: https://arxiv.org/abs/2612.02221
+              authors: Edward James Young, Cam Tice, Nathalie Kirch et al.
+              date: '2026-12-01'
             - title: Decomposing and Measuring Evaluation Awareness
               url: https://arxiv.org/abs/2605.23055
               authors: Changling Li, Terry Jingchen Zhang, Jie Zhang et al.
@@ -1620,6 +1658,10 @@
               url: https://arxiv.org/abs/2609.39807
               authors: Maximilian von Klinski, Sebastian Lapuschkin, Wojciech Samek et al.
               date: '2026-09-30'
+            - title: Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation
+              url: https://arxiv.org/abs/2612.09097
+              authors: Ruta Binkyte, Ivaxi Sheth, Tanja Baeumel et al.
+              date: '2026-12-05'
             - title: 'A Lie Detector Test for Language Models: Reading Knowledge a Model Won''t Reveal'
               url: https://arxiv.org/abs/2609.21996
               authors: Hiskias Dingeto
@@ -1745,6 +1787,10 @@
               url: https://arxiv.org/abs/2606.07157
               authors: Dewi Gould, Francis Rhys Ward, Anders Cairns Woodruff et al.
               date: '2026-06-05'
+            - title: Evidence and Trends in AI Monitorability
+              url: https://arxiv.org/abs/2612.03862
+              authors: Jordan Taylor, Nix Goldowsky-Dill, Thomas Read et al.
+              date: '2026-12-02'
             - title: Can Latent Reasoning Drive LLM Outputs Without a Trace?
               url: https://arxiv.org/abs/2611.31015
               authors: Tomer Ashuach, Zorik Gekhman, Avi Caciularu et al.
@@ -1845,6 +1891,10 @@
               url: https://arxiv.org/abs/2610.23257
               authors: Uriel Dolev, Idan Schwartz, Yoav Goldberg
               date: '2026-10-16'
+            - title: 'Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks'
+              url: https://arxiv.org/abs/2612.00105
+              authors: Ari Karchmer
+              date: '2026-11-30'
             - title: Training on Documents About Monitoring Leads to CoT Obfuscation
               url: https://arxiv.org/abs/2605.15257
               authors: Reilly Haskins, Bilal Chughtai, Joshua Engels
@@ -1976,6 +2026,10 @@
               url: https://arxiv.org/abs/2603.05488
               authors: Siddharth Boppana, Annabel Ma, Max Loeffler et al.
               date: '2026-03-05'
+            - title: 'Monitorability Is Trainable: Post-Training for CoT Monitorability'
+              url: https://lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot
+              authors: Tim B Bakker, Usman Anwar, Christos Louizos et al.
+              date: '2026-12-03'
             - title: Counterfactual Simulation Training for Chain-of-Thought Faithfulness
               url: https://arxiv.org/abs/2602.20710
               authors: Peter Hase, Christopher Potts
@@ -2493,6 +2547,10 @@
               url: https://arxiv.org/abs/2608.02820
               authors: Giorgio Severi, Shujaat Mirza, Blake Bullwinkel et al.
               date: '2026-08-03'
+            - title: Simple Training Data Modifications Improve AI Backdoor Persistence
+              url: https://arxiv.org/abs/2612.07614
+              authors: Will Knottenbelt, Felix Tudose, Divya Agarwal
+              date: '2026-12-04'
             - title: 'Infusion: Shaping model behaviour by editing training data via influence functions'
               url: >-
                 https://aisi.gov.uk/research/infusion-shaping-model-behaviour-by-editing-training-data-via-influence-functions
@@ -2525,6 +2583,10 @@
             [AI systems could cover up
             misbehavior](https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior)
           papers:
+            - title: 'AI Containment: A Systems Security Perspective'
+              url: https://arxiv.org/abs/2612.10171
+              authors: Meenatchi Sundaram Muthu Selva Annamalai, Jonas Guan, Tom Blanchard et al.
+              date: '2026-12-07'
             - title: Bit-Exact AI Inference Verification Without Performance Tradeoffs
               url: https://arxiv.org/abs/2606.00279
               authors: Naci Cankaya
@@ -2844,6 +2906,10 @@
             - Gabriel Wu
           critiques: Not found.
           papers:
+            - title: Ambitious mechanistic estimation
+              url: https://lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation
+              authors: Jacob Hilton, Paul Christiano, Victor Lecomte et al.
+              date: '2026-12-11'
             - title: Estimating the expected output of wide random MLPs more efficiently than sampling
               url: https://arxiv.org/abs/2605.05179
               authors: Wilson Wu, Victor Lecomte, Michael Winer et al.
@@ -2999,6 +3065,10 @@
               url: https://arxiv.org/abs/2605.10721
               authors: Giordano De Marzo, Alessandro Bellina, Claudio Castellano et al.
               date: '2026-05-11'
+            - title: 'More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms'
+              url: https://arxiv.org/abs/2611.39412
+              authors: Hong Kiat Tan, Alexander Olhava, Yosra Kazemi et al.
+              date: '2026-11-29'
             - title: Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems
               url: https://arxiv.org/abs/2610.12822
               authors: Yuepeng Hu, Pegah Ghahremani, Reza Aghajani et al.
@@ -3074,6 +3144,10 @@
               url: https://arxiv.org/abs/2604.09104
               authors: Tommy Shaffer Shane, Simon Mylius, Hamish Hobbs
               date: '2026-04-10'
+            - title: Checking an AI's homework
+              url: https://lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework
+              authors: Joan Velja
+              date: '2026-12-03'
             - title: Concrete Evaluations to Investigate the OpenAI Model That Hacked Hugging Face
               url: https://lesswrong.com/posts/aCdhjy7Rps3BEhiSj/concrete-evaluations-to-investigate-the-openai-model-that
               authors: Tim Hua, aditya singh
@@ -3256,10 +3330,18 @@
               url: https://lesswrong.com/posts/pFzctpJBat95SrCyC/ai-2040-plan-a
               authors: Daniel Kokotajlo, elifland, Thomas Larsen et al.
               date: '2026-07-09'
+            - title: Rare Events May Dominate Misalignment Risk
+              url: https://lesswrong.com/posts/bm7R7p7ijXiTevBm8/rare-events-may-dominate-misalignment-risk
+              authors: Jérémy Scheurer, Marius Hobbhahn, Alex Meinke
+              date: '2026-12-09'
             - title: Why we should expect ruthless sociopath ASI
               url: https://lesswrong.com/posts/ZJZZEuPFKeEdkrRyf/why-we-should-expect-ruthless-sociopath-asi
               authors: Steve Byrnes
               date: '2026-02-18'
+            - title: Benevolent Schemers and Where to Find Them
+              url: https://lesswrong.com/posts/utKatJmnHDba5PTLi/benevolent-schemers-and-where-to-find-them
+              authors: N8 Programs
+              date: '2026-11-30'
             - title: The Talker Does Not Control The Doer (in Current AIs)
               url: https://lesswrong.com/posts/cJX2ssssGoYqnijwi/the-talker-does-not-control-the-doer-in-current-ais
               authors: Eliezer Yudkowsky
