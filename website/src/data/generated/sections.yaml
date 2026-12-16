@@ -2805,6 +2805,10 @@
                 https://lesswrong.com/posts/MzenSrmZ3pT2pCnvp/frontier-models-state-different-decision-theory-preferences-2
               authors: Alex Kastner
               date: '2026-09-30'
+            - title: Current Research Threads in Agent Foundations at Resolution
+              url: https://www.lesswrong.com/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution
+              authors: SamEisenstat, Scott Garrabrant, abramdemski et al.
+              date: '2026-12-16'
         - id: corrigibility_theory
           name: Corrigibility theory
           summary: >-

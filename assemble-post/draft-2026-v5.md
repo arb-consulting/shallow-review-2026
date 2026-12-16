@@ -1074,6 +1074,7 @@
 - **[Kimi likes causal decision theory more after RL in twin prisoner's dilemmas](https://lesswrong.com/posts/hfNBEKaStASAYMLiu/kimi-likes-causal-decision-theory-more-after-rl-in-twin-1)**, *oakhu*, 2026-08-15
 - **[CLR's Safe Pareto Improvements Research Agenda](https://lesswrong.com/posts/YAie7SxrB28ZksLvE/clr-s-safe-pareto-improvements-research-agenda-1)**, *Anthony DiGiovanni*, 2026-04-20
 - **[Frontier models state different decision theory preferences depending on who's asking](https://lesswrong.com/posts/MzenSrmZ3pT2pCnvp/frontier-models-state-different-decision-theory-preferences-2)**, *Alex Kastner*, 2026-09-30
+- **[Current Research Threads in Agent Foundations at Resolution](https://www.lesswrong.com/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution)**, *SamEisenstat, Scott Garrabrant, abramdemski et al.*, 2026-12-16
 
 
 ---
