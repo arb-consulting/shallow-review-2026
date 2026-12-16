@@ -14,6 +14,8 @@ Maps of the field
 
 * [We made a map of the doom debate](https://www.lesswrong.com/posts/dZZD5Lviid2mALAZL/we-made-a-map-of-the-doom-debate)
 
+* [An Unsupervised Analysis of AI Safety Research](https://www.lesswrong.com/posts/k6osyXsothfitiiHZ/an-unsupervised-analysis-of-ai-safety-research) (wlancer): clusters arXiv, LessWrong and Alignment Forum papers into nine research areas and tracks publication trends, updating Kirchner et al.'s 2022 analysis
+
 Maps of organizations
 
 * [The AI Safety Landscape: A working atlas](https://github.com/SilviaSantano/The-AI-Safety-Landscape-Guide) (Santano): organizations grouped by where they intervene, each with its threat model and theory of change
