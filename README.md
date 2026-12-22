@@ -1,4 +1,4 @@
-# Shallow Review of Technical AI Safety 2025 - data and pipelines
+# Shallow Review of Technical AI Safety 2026 - data and pipelines
 
 > For the [Shallow review 2025 website](https://shallowreview.ai) source code, see the [`arb-consulting/shallow-review-website`](https://github.com/arb-consulting/shallow-review-website/) repository.
 
