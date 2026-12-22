@@ -84,7 +84,7 @@ function convertAgenda({ id, name }) {
     seeAlso,
     approach: slug(take("General approach")),
     targetCase: slug(take("Target case")),
-    people: take("Key people").split(", "),
+    people: take("Some names").split(", "),
     critiques: take("Critiques"),
     papers,
   };
@@ -159,26 +159,28 @@ function loadEntries() {
 }
 
 const entriesByUrl = loadEntries();
+const notInDatabase = [];
 const rows = sections.flatMap((section) =>
   section.groups.flatMap(({ area, agendas }) =>
     agendas.flatMap((agenda) =>
       agenda.papers.map((paper) => {
+        // Papers added by hand after the last pipeline run have no database entry, so their extra fields stay empty
         const details = entriesByUrl.get(paper.url);
-        assert(details, `Not in data.db: ${paper.url}`);
+        if (!details) notInDatabase.push(paper.url);
         return {
           title: paper.title,
           url: paper.url,
-          authors: details.authors.join("; ") || paper.authors,
-          organizations: details.author_organizations.join("; "),
+          authors: details?.authors.join("; ") || paper.authors,
+          organizations: details?.author_organizations.join("; "),
           date: paper.date,
           sub_agenda: agenda.name,
           area: area?.name,
           section: section.name,
           general_approach: entries.get(agenda.id).fields["General approach"],
           target_case: entries.get(agenda.id).fields["Target case"],
-          llm_summary: details.summary,
-          citations: details.citation_count,
-          lesswrong_karma: details.lw_karma,
+          llm_summary: details?.summary,
+          citations: details?.citation_count,
+          lesswrong_karma: details?.lw_karma,
         };
       })
     )
@@ -196,6 +198,7 @@ fs.writeFileSync(CSV, "\ufeff" + csv + "\n"); // Excel needs the byte order mark
 const agendas = sections.flatMap((s) => s.groups.flatMap((g) => g.agendas));
 const papers = agendas.reduce((sum, a) => sum + a.papers.length, 0);
 console.log(`${sections.length} parts, ${agendas.length} agendas, ${papers} outputs`);
+if (notInDatabase.length) console.log(`Not in data.db (extra CSV fields left empty):\n  ${notInDatabase.join("\n  ")}`);
 lines.forEach((l, i) => {
   if (l.includes("TODO")) console.log(`Still TODO at line ${i + 1}: ${l.slice(0, 80)}`);
 });

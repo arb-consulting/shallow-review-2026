@@ -45,7 +45,7 @@ export default function SimilarityPage() {
               <strong>See also</strong> (40%): either agenda lists the other under &quot;See also&quot;
             </li>
             <li>
-              <strong>People</strong> (30%): the share of their key people that they have in common
+              <strong>People</strong> (30%): the share of their listed names that they have in common
             </li>
             <li>
               <strong>Area</strong> (10%): they are in the same area of the taxonomy
