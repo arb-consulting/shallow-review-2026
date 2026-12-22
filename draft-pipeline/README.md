@@ -60,18 +60,20 @@ URL lists ──add──▶ entries table
 7. **Process the edited draft.** After people edit the draft, `process_draft.py parse` splits it into agendas and
    papers, fills paper metadata from the database and uses an LLM to extract agenda attributes. Then
    `process_draft.py format` renders the parsed JSON with `draft_template.md` (or a template in `templates/`).
+   The 2026 post was made another way: the edited draft moved to `../assemble-post`, which builds the post and has
+   the final text. There the "Key people" field is called "Some names".
 
 ## Inputs
 
 - **Entries:** URL lists in `data/sources-links/` (one URL per line, `#` for comments) or CSVs. Use `--source <label>`
-  when adding so you can filter by provenance later. The 2026 review's selected sources are the `facets-*-2026.txt`
-  lists (see "Running on the 2026 selected sources").
+  when adding so you can filter by provenance later. The 2026 review's sources are
+  the five lists in that folder (see "Running on the 2026 selected sources").
 - **Taxonomy:** `taxonomy.yaml` in the data folder (`DATA_PATH`, see "Things to watch for"). It's a tree of `id`, `name`, `description` and `children`, and only leaves
   can be assigned. Leaves may also have `examples`, and nodes may have `sr2024` (context from the 2024 review), which
   export prints. Optional top-level `year` and `agenda_fields` set the draft's year and the agenda fields printed
-  under each category (see `docs/DATA.md`). It holds the 2026 taxonomy: since 2026-11-14 the data-driven one from
-  `../taxonomy-discovery/data-driven-taxonomy.md` (4 areas, 15 agendas). The earlier hand-written draft is kept as
-  `taxonomy-draft-2026-11-03.yaml` (and its enriched copy as `taxonomy-enriched-draft-2026-11-03.yaml`); the scripts
+  under each category (see `docs/DATA.md`). It holds the 2026 taxonomy (6 parts, 14 areas and 51
+  agendas), based on `../taxonomy-discovery/combined-taxonomy.md`. Two earlier versions are kept as
+  `taxonomy-draft-2026-11-03.yaml` and `taxonomy-data-driven-2026-11-14.yaml`, each with an enriched copy; the scripts
   don't read those. `enrich_taxonomy.py` writes `taxonomy-enriched.yaml` next to `taxonomy.yaml`.
 
 ## Setup
@@ -184,7 +186,7 @@ its fields are left empty. Agendas already in the file are kept unless you pass 
 | Export the pruned draft: each category's 10 most important entries | `uv run python src/export_draft.py --top 10 -o draft.md` | most important first; fails if an entry has no importance score (run `score_entries.py` first) |
 | Export the pruned draft: entries with importance ≥ 0.5, at most 10 per category | `uv run python src/export_draft.py --min-importance 0.5 --top 10 -o draft.md` | most important first (equal importance: best category fit first); a category with fewer than 10 such entries keeps only those. `--min-importance` is inclusive (0.5 keeps the entries scored exactly 0.50) |
 | Export the pruned draft used for 2026: at most 10 per category, importance ≥ 0.5, but at least 3 per category | `uv run python src/export_draft.py --top 10 --min-importance 0.5 --min-per-category 3 -o draft.md` | as above, except a category with fewer than 3 entries at 0.5 or above still shows its 3 most important, so thin agendas stay visible |
-| Update a draft with new sources without dropping any of its items | add `--keep-from draft-2026-v3.md` | every item of the earlier draft is kept (like `include` feedback); other items still fill each category's top N, so a new entry gets in only if it would make the top N. Items not in the database are listed as a warning, so add hand-added items as entries first (see "Updating the draft with new sources") |
+| Update a draft with new sources without dropping any of its items | add `--keep-from archive/draft-2026-v3.md` | every item of the earlier draft is kept (like `include` feedback); other items still fill each category's top N, so a new entry gets in only if it would make the top N. Items not in the database are listed as a warning, so add hand-added items as entries first (see "Updating the draft with new sources") |
 | Put a picture of the taxonomy at the top of the draft | add `--image ../taxonomy-discovery/results/agenda-bubbles-combined-classified.png` | the path is relative to the draft file; regenerate the picture with `uv run python bubble_chart_combined.py --from-db` in `taxonomy-discovery` after reclassifying |
 | Export the draft with each item's fit score, importance, id and summary | `uv run python src/export_draft.py --details -o draft.md` | By default each item shows only its title link, authors and date |
 | Export the draft from the enriched taxonomy, failing on empty fields | `uv run python src/export_draft.py --strict -o draft.md` | `--strict` fails if any agenda field is empty |
@@ -215,8 +217,8 @@ to be redone.
 ## Running on the 2026 selected sources
 
 `data/sources-links/` holds the 2026 sources: `shortlist-arxiv-2026.txt` and `shortlist-lw-2026.txt` (the arXiv and
-LessWrong shortlists, written by `scraping-scripts/export_for_pipeline.py`), plus `facets-org-2026.txt` (80 org pages)
-and `facets-safetystack-2026.txt` (42 Safety Stack items). URLs already in the database are skipped.
+LessWrong shortlists, written by `scraping-scripts/export_for_pipeline.py`), plus `facets-org-2026.txt` (80 org pages),
+`facets-safetystack-2026.txt` (42 Safety Stack items) and `hand-picked-2026.txt` (131 links added by hand). URLs already in the database are skipped.
 
 ```bash
 for f in data/sources-links/*.txt; do
@@ -235,7 +237,7 @@ uv run python src/export_draft.py --top 10 \
 
 ## Updating the draft with new sources
 
-To add recent sources to an existing draft (draft v4 added late-November 2026 sources to v3) without changing the
+To add recent sources to an existing draft (draft v4 added late-November 2026 sources to v3, and v5 added December ones) without changing the
 taxonomy or dropping any of the draft's items:
 
 1. Back up `data/data.db`, then rerun the scrapers for the new month only (see `../scraping-scripts/README.md`): the
@@ -306,6 +308,8 @@ An example `classifier_output` value (the `categories` are the leaf categories, 
 - `data/data.db`: the single SQLite database (schemas in `docs/DATA.md`)
 - `data/scraped/`: cached pages as `<hash>.html.zst`
 - `runs/`: a log file per run
+- `draft-2026-v5.md`: the last draft exported for 2026, before the final edits in `../assemble-post`
+- `archive/`: earlier 2026 drafts
 - `archive/data-2025/`: the archived 2025 review (its database, dated draft snapshots, source lists). Not used by the scripts
 
 ## Things to watch for

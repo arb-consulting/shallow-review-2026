@@ -20,7 +20,7 @@
         "http.server",
         "8765",
         "--directory",
-        "taxonomy/site"
+        "archive/taxonomy/site"
       ],
       "port": 8765
     },
@@ -32,7 +32,7 @@
         "http.server",
         "8767",
         "--directory",
-        "facets-shared/site"
+        "archive/facets-shared/site"
       ],
       "port": 8767
     },
@@ -44,7 +44,7 @@
         "http.server",
         "8768",
         "--directory",
-        "facets-shared/site"
+        "archive/facets-shared/site"
       ],
       "port": 8768
     },

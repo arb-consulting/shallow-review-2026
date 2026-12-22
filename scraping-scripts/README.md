@@ -6,8 +6,10 @@ Optional scrapers that find candidate papers and posts for the Shallow Review of
 
 | Scraper | Finds | Pipeline | Details |
 | --- | --- | --- | --- |
-| [`arxiv-scraper/`](arxiv-scraper/) | arXiv papers | Keyword search month by month, with Semantic Scholar citation data → Claude Haiku rates each paper 1–5 and keeps 4+ → Claude Opus shortlists the most important ~9% per month. For January to October 9, 2026: 12,183 papers → 1,537 → 135 | [README](arxiv-scraper/README.md) |
-| [`AF-and-LW-scraper/`](AF-and-LW-scraper/) | Alignment Forum and LessWrong posts | Fetches a year of posts (one LessWrong scrape also covers every Alignment Forum post) → Claude Haiku rates them and keeps the highly relevant ones (~20%) → Claude Opus shortlists the most important ~12% per month (~160 a year) | [README](AF-and-LW-scraper/README.md) |
+| [`arxiv-scraper/`](arxiv-scraper/) | arXiv papers | Keyword search month by month, with Semantic Scholar citation data → Claude Haiku rates each paper 1–5 and keeps 4+ → Claude Opus shortlists the most important 20% per month. Results here, up to 12 December 2026: 15,208 papers → 1,944 → 386 | [README](arxiv-scraper/README.md) |
+| [`AF-and-LW-scraper/`](AF-and-LW-scraper/) | Alignment Forum and LessWrong posts | Fetches a year of posts (one LessWrong scrape also covers every Alignment Forum post) → Claude Haiku rates them and keeps the highly relevant ones (~20%) → Claude Opus shortlists the most important 12% per month. Results here, up to 12 December 2026: 7,187 posts → 1,530 → 183 | [README](AF-and-LW-scraper/README.md) |
+
+The post covers sources up to 21 December, so its Methods section gives slightly higher counts. That last update is not in this folder.
 
 ### Setup
 

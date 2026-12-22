@@ -18,13 +18,17 @@ OUT_DIR = combined.HERE / "results"
 INK, MUTED, SURFACE = combined.INK, combined.MUTED, combined.SURFACE
 
 # Layout in inches (the axes use 1 data unit = 1 inch)
-COL_W = 4.1          # width of one column
+COL_W = 4.25         # width of one column
 R_MAX = 0.55         # radius of the largest agenda bubble in any part
 BX = 0.65            # bubble centre, from the column's left edge
 LX = 1.35            # label start, from the column's left edge
-LINE = 0.19          # height of one 12pt label line (12pt x 1.12 spacing)
-AREA_HEAD = 0.75     # area heading, its source count and the coloured rule
-ROW_GAP = 0.22       # space between agenda rows
+LINE = 0.29          # height of one 17pt label line
+LABEL_WRAP = 19      # characters per label line
+LABEL_WRAP_WIDE = 22  # same, for one-column parts, which have room to the right
+HEAD_WRAP = 23       # characters per area-heading line
+HEAD_LINE = 0.32     # height of one 19pt area-heading line
+AREA_HEAD = 0.62     # source count and the coloured rule, under the area heading's lines
+ROW_GAP = 0.28       # space between agenda rows
 MAX_PER_COL = 3      # agendas per column for single-area parts
 
 
@@ -32,9 +36,9 @@ def strip_number(name: str) -> str:
     return re.sub(r"^[IVX]+\.\s*|^\d+(\.\d+)?\.?\s*", "", name)
 
 
-def row_height(k: float, n: int, name: str) -> float:
-    lines = len(combined.wrap(name, 22))
-    return max(2 * k * max(n, 1) ** 0.5, LINE * lines + 0.3) + ROW_GAP
+def row_height(k: float, n: int, name: str, label_wrap: int) -> float:
+    lines = len(combined.wrap(name, label_wrap))
+    return max(2 * k * max(n, 1) ** 0.5, LINE * lines + 0.35) + ROW_GAP
 
 
 def draw_part(p: int, k: float) -> None:
@@ -46,11 +50,16 @@ def draw_part(p: int, k: float) -> None:
     else:
         columns = [(strip_number(area), agendas) for area, agendas in areas]
 
+    label_wrap = LABEL_WRAP if len(columns) > 1 else LABEL_WRAP_WIDE
+
+    # Headings in one chart share a height, so the rules line up
+    head_h = AREA_HEAD + HEAD_LINE * max(len(combined.wrap(h, HEAD_WRAP)) if h else 0 for h, _ in columns)
+
     def column_height(head, agendas) -> float:
-        return (AREA_HEAD if head else 0) + sum(row_height(k, a[2], a[1]) for a in agendas)
+        return (head_h + 0.05 if head else 0) + sum(row_height(k, a[2], a[1], label_wrap) for a in agendas)
 
     body_h = max(column_height(h, a) for h, a in columns)
-    height, width = body_h + 0.75, max(COL_W * len(columns) + 0.45, 6.4)  # wide enough for the footnote
+    height, width = body_h + 0.25, max(COL_W * len(columns) + 0.45, 6.4)  # min width: one-column parts
     fig = plt.figure(figsize=(width, height), facecolor=SURFACE)
     ax = fig.add_axes((0, 0, 1, 1))
     ax.set_xlim(0, width)
@@ -61,28 +70,29 @@ def draw_part(p: int, k: float) -> None:
     for c, (head, agendas) in enumerate(columns):
         x0, y = 0.15 + c * COL_W, height - 0.2
         if head:
-            ax.text(x0, y, head, ha="left", va="top", fontsize=14, fontweight="bold", color=INK)
-            ax.text(x0, y - 0.3, f"{sum(a[2] for a in agendas)} sources", ha="left", va="top", fontsize=11,
+            head_lines = combined.wrap(head, HEAD_WRAP)
+            ax.text(x0, y, "\n".join(head_lines), ha="left", va="top", fontsize=19, fontweight="bold", color=INK,
+                    linespacing=1.1)
+            ax.text(x0, y - HEAD_LINE * len(head_lines) - 0.05, f"{sum(a[2] for a in agendas)} sources", ha="left",
+                    va="top", fontsize=16,
                     color=MUTED)
-            ax.plot([x0, x0 + COL_W - 0.35], [y - 0.62, y - 0.62], color=colour, linewidth=3.5,
+            ax.plot([x0, x0 + COL_W - 0.35], [y - head_h + 0.16, y - head_h + 0.16], color=colour, linewidth=3.5,
                     solid_capstyle="round")
-            y -= AREA_HEAD + 0.05
+            y -= head_h + 0.05
         for aid, name, n, _, _ in agendas:
-            h = row_height(k, n, name)
+            h = row_height(k, n, name, label_wrap)
             cy = y - (h - ROW_GAP) / 2
             r = k * max(n, 1) ** 0.5
             ax.add_patch(Circle((x0 + BX, cy), r, facecolor=colour, alpha=0.28, edgecolor="none"))
             ax.add_patch(Circle((x0 + BX, cy), r, facecolor="none", edgecolor=colour, linewidth=2.2))
-            lines = combined.wrap(name, 22)
-            top = cy + (LINE * len(lines) + 0.25) / 2
-            ax.text(x0 + LX, top, "\n".join(lines), ha="left", va="top", fontsize=12, fontweight="bold",
+            lines = combined.wrap(name, label_wrap)
+            top = cy + (LINE * len(lines) + 0.3) / 2
+            ax.text(x0 + LX, top, "\n".join(lines), ha="left", va="top", fontsize=17, fontweight="bold",
                     color=INK, linespacing=1.12)
-            ax.text(x0 + LX, top - LINE * len(lines) - 0.05, f"{n} sources", ha="left", va="top", fontsize=10.5,
+            ax.text(x0 + LX, top - LINE * len(lines) - 0.05, f"{n} sources", ha="left", va="top", fontsize=15,
                     color=MUTED)
             y -= h
 
-    ax.text(0.15, 0.12, "Bubble area = sources classified into each agenda. Same scale in every chart.",
-            ha="left", va="bottom", fontsize=10, color=MUTED)
     out = OUT_DIR / f"part-bubbles-{p + 1}.png"
     fig.savefig(out, dpi=150, facecolor=fig.get_facecolor())
     plt.close(fig)

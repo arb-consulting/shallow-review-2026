@@ -19,7 +19,7 @@ from pathlib import Path
 import pandas as pd
 from datasets import load_dataset
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent / "output"
 SCRAPERS = ROOT / "scraping-scripts"
 
@@ -85,13 +85,13 @@ def load_reference():
     add("lw", "raw", read_csvs(lw / "1-lw-posts-raw.csv"), ["url", "link_url"])
     add("lw", "filtered", read_csvs(lw / "2-lw-posts-highly-relevant.csv"), ["url", "link_url"])
 
-    fs = ROOT / "facets-shared/input"
+    fs = ROOT / "archive/facets-shared/input"
     add("arxiv", "filtered", read_csvs(fs / "arxiv-papers-filtered/*.csv"), ["pdf_url"], id_col="arxiv_id")
     add("arxiv", "shortlisted", read_csvs(fs / "arxiv-papers-shortlisted.csv"), ["pdf_url"], id_col="arxiv_id")
     add("lw", "shortlisted", read_csvs(fs / "lw-notable-posts.csv"), ["url", "link_url"])
 
     links = [l.strip() for l in open(ROOT / "draft-pipeline/data/sources-links-candidates/arxiv-2026.txt") if l.startswith("http")]
-    db = sqlite3.connect(ROOT / "safety-stack/data-2026/data.db")
+    db = sqlite3.connect(ROOT / "archive/safety-stack/data-2026/data.db")
     links += [u for (u,) in db.execute("select url from collect")]
     add("draft-pipeline", "shortlisted", pd.DataFrame({"url": links}), ["url"])
     return pd.DataFrame(rows)

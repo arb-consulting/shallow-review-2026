@@ -1,6 +1,6 @@
 # 2026 Taxonomy
 
-![2026 taxonomy](../taxonomy-discovery/results/agenda-bubbles-combined-classified.png)
+![2026 taxonomy](../../taxonomy-discovery/results/agenda-bubbles-combined-classified.png)
 
 - **1. [Training aligned models](#training_aligned_models)**: How training (data, fine-tuning, RL, written targets) determines what models learn, want and are, and methods that use training to make them aligned.
   - 1.1 [Training data & generalization](#data_and_generalization): How training data shapes behaviour, and why training generalizes the way it does.

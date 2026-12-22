@@ -6,7 +6,7 @@
 - **Draft 1:** the hand-written taxonomy (`draft-pipeline/data/taxonomy-draft-2026-11-03.yaml`, the same as `draft-taxonomy.md`). It has 12 areas and 43 agendas.
 - **Draft 2:** the data-driven taxonomy currently in `draft-pipeline/data/taxonomy.yaml` (`data-driven-taxonomy.md`). It has 4 areas and 15 agendas.
 - **Your notes** on reading the Draft 2 draft.
-- **The 2025 review** (`documents/shallow-review-2025.md`).
+- **The 2025 review** (`archive/documents/shallow-review-2025.md`).
 
 **Evidence used throughout**
 - **D1 n:** entries per Draft 1 agenda, from the export of 2026-11-10 (`draft-2026-facets.md`). That export classified the earlier 499 facets sources with Draft 1.
