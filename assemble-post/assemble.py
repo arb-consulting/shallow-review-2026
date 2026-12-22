@@ -3,7 +3,7 @@
 The output follows the outline of the 2025 post (documents/shallow-review-2025.md):
 title and links, the editorial (introduction and the year in brief), the main post
 (taxonomy and agenda sections), then the closing sections in sections/ (agendas without
-public outputs, graveyard, methods, acknowledgments), in filename order.
+public outputs, graveyard, methods, other reviews), in filename order.
 
     python assemble.py                      # editorial.md + draft-2026-v5.md -> shallow-review-2026.md
     python assemble.py --draft other.md -o out.md
@@ -20,13 +20,13 @@ HERE = Path(__file__).parent
 HEADER = """\
 # Shallow review of technical AI safety, 2026
 
-Stephen McAleese, Jord Nguyen, Lenz Dagohoy, Boden Moraski, Gavin Leech
+Stephen McAleese, Lenz Dagohoy, Jord Nguyen, Boden Moraski, Tomáš Gavenčiak, Gavin Leech
 
 [**Website**](https://2026.shallowreview.ai)   ·   [**Data**](https://2026.shallowreview.ai/shallow-review-2026-papers.csv)   ·   [**Repo**](https://github.com/smcaleese/shallow-review-2026)
 """
 
 # Closing sections, assembled in filename order: agendas without public outputs, graveyard,
-# methods, acknowledgments. Add a file (e.g. "5-appendix.md") to add a section.
+# methods, other reviews. Add a file (e.g. "6-appendix.md") to add a section.
 SECTIONS_DIR = HERE / "sections"
 
 # Google Docs export escapes that the editorial writing rules forbid (e.g. "2026\." or "1\)").

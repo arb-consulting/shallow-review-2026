@@ -3,7 +3,7 @@ import { APP_SHORT_TITLE } from "@/constants/app";
 
 export const metadata = {
   title: `About | ${APP_SHORT_TITLE}`,
-  description: "About the Shallow Review of Technical AI Safety: scope, authors and acknowledgments",
+  description: "About the Shallow Review of Technical AI Safety: scope and authors",
 };
 
 export default function Page() {
