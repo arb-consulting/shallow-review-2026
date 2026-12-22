@@ -1,6 +1,6 @@
 ## How to write a section
 
-1. **Read the shallow review draft first.** Read [draft-2026-v3.md](../draft-pipeline/draft-2026-v3.md) for the agenda you are writing about. Note what is new this year: new results on existing agendas, new sub-agendas, and new agendas that did not exist in 2025.
+1. **Read the shallow review draft first.** Read [draft-2026-v3.md](../../draft-pipeline/archive/draft-2026-v3.md) for the agenda you are writing about. Note what is new this year: new results on existing agendas, new sub-agendas, and new agendas that did not exist in 2025.
 2. **Open the sources you plan to cite.** The draft's one-line summaries are not enough. For each output you want to mention, open the link and read the abstract and at least the first 500 words. Also skim the key figures and the conclusions. Only make claims that the source itself supports.
 3. **Use the reading as inspiration, not as a template.** The editorial should not summarize the draft entry by entry. Pick the two to four developments that matter most, and explain what changed and why it matters for the agenda.
 4. **Justify claims with links to individual sources.** Each claim should link directly to the paper or post it rests on, such as an arXiv paper, a LessWrong/Alignment Forum post or a lab's research post. Don't link to the shallow review draft, the taxonomy, or a summary or aggregator page.

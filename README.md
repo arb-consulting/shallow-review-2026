@@ -1,76 +1,59 @@
-# Shallow Review of Technical AI Safety 2026 - data and pipelines
+# Shallow Review of Technical AI Safety 2026
 
-> The source code for the [Shallow Review 2026 website](https://2026.shallowreview.ai) is in the [`website`](website/) directory. For the [2025 website](https://shallowreview.ai), see the [`arb-consulting/shallow-review-website`](https://github.com/arb-consulting/shallow-review-website/) repository.
+The data and code behind the 2026 shallow review: a list of the year's technical AI safety work, sorted into 51 research agendas.
 
-This is the main repository for the Shallow Review of Technical AI Safety 2026, containing both the data and code of our pipeline, in the hopes that it may be useful to others.
+- **Post:** [Shallow review of technical AI safety, 2026](https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1) on LessWrong
+- **Website:** [2026.shallowreview.ai](https://2026.shallowreview.ai)
+- **Data:** [every paper and post in the review](https://2026.shallowreview.ai/shallow-review-2026-papers.csv), as a CSV file
 
-Most of the code and data is stored in the `draft-pipeline` directory, described below. [`scraping-scripts`](scraping-scripts/) contains the scrapers and link collectors for the Alignment Forum / LessWrong and Arxiv.
+By Stephen McAleese, Lenz Dagohoy, Jord Nguyen, Boden Moraski, Tomáš Gavenčiak and Gavin Leech.
 
-Authors: [@gavento](https://github.com/gavento) and [@smcaleese](https://github.com/smcaleese), with contributions from other members of the Shallow Review team.
+## How the review is made
 
-
-## Data
-
-### Exported agendas and outputs
-
-The exported agendas (86) and included output items (827) are also available as CSV files in the [`draft-pipeline/archive/data-2025/2025-12-16-draft-post-review`](draft-pipeline/archive/data-2025/2025-12-16-draft-post-review) directory as `agendas.csv` and `papers.csv`. Note that these do not contain all the information available in the machine-readable data below (e.g. some extra attributes for "Labs" agendas, subsections of outputs, etc.) but may be suitable for simple analysis and data processing. Note that in `papers.csv`, the `link_text` column is what we are using in the review (it may or may not match the `title` column). The agendas do not contain the China and Other "Labs" agendas, and the other "Labs" agendas use slightly different attributes from all the others, limiting their usefulness for further processing (feel free to filter them out).
-
-You can also find the tables as Google sheets here: [agendas](https://docs.google.com/spreadsheets/d/1uwqeSkl1fGO7bWbbDdNi5QbJ_Zw_a6HO-XlnO18ohLc/edit?gid=249818450#gid=249818450), [outputs](https://docs.google.com/spreadsheets/d/1uwqeSkl1fGO7bWbbDdNi5QbJ_Zw_a6HO-XlnO18ohLc/edit?gid=803096912#gid=803096912).
-
-### Full machine-readable data
-
-The machine-readable export of the final version is stored in the [`draft-pipeline/archive/data-2025/2025-12-16-draft-post-review`](draft-pipeline/archive/data-2025/2025-12-16-draft-post-review) directory as both JSON and YAML (same data). [`source.md`](draft-pipeline/archive/data-2025/2025-12-16-draft-post-review/source.md) is the final version of the reviewer document as Markdown the data was extracted from with `uv run ./process_draft.py parse []...]`.
-
-[`taxonomy/input/taxonomy-2025.yaml`](taxonomy/input/taxonomy-2025.yaml) is the taxonomy of the categories and subcategories as of the final version of the source document.
-
-### Data.db
-
-The main SQLite database file is [`draft-pipeline/archive/data-2025/data.db`](draft-pipeline/archive/data-2025/data.db) and has the following tables (no foreign key constraints though there are relations between the tables):
-
-- The `classify` table has the most valuable informationcontains the information about all the collected links, and for most of them their extracted metadata (title, authors, summary, etc.) and their classification scores (ai_safety_relevance, shallow_review_inclusion). Note that some of the category IDs suggested there do not match the current `taxonomy.yaml`, as the hierarchy has been evolving throughout our process.
-- The `scrape` table contains the metadata for the scraped links. These are stored under `draft-pipeline/data/scraped` (the 2025 pages are no longer tracked).
-- The `collect` is an auxiliary table collecting pages to collect additional paper links from, and the collection results.
-
-The database is the main source of truth about the outputs (scrapes, metadata, LLM classification etc.) but also stores the state of each record, allowing for incremental processing of various stages of the pipeline.
-
-### Link and paper scrapes
-
-All the links were scraped with a selenium browser, and the HTML was stored in the  directory. These are URL hashes, and primarily referenced by the `scrape` table in the `data.db` database.
-
-### URL lists
-
-We collected URLs from a variety of sources. Most (but not all) of them can be found in various forms under the `draft-pipeline/archive/data-2025/sources-links-2025` directory.
-
-## Pipeline code
-
-*Caveat emptor:* The pipline code has evolved dramatically over the course of the project, and is not meant to be a stable codebase. The current version was used to generate the machine-readable data of the final version of the reviewer document but some components may be outdated in various ways (e.g. early link collection). The main use of the codebase is for the prompts and templates, querying details of the process of LLMs, internally as the basis for next-gen tooling we'll create, and code archeology material.
-
-### Technical overview
-
-Requires Python ≥3.12 and `uv` for package management.
-
-```bash
-# Install dependencies
-uv sync
-
-# Install playwright browsers
-uv run playwright install chromium
+```
+scraping-scripts ──▶ draft-pipeline ──▶ assemble-post ──▶ website
+  find papers         classify, score      add the text      publish
+  and posts           and draft            around the lists
+                           ▲
+                  taxonomy-discovery
+                  choose the agendas
 ```
 
-Create a `.env` file in the project root:
+| Folder | What it does |
+|---|---|
+| [`scraping-scripts/`](scraping-scripts/) | Collects arXiv papers and LessWrong / Alignment Forum posts, and uses Claude to filter and shortlist them |
+| [`taxonomy-discovery/`](taxonomy-discovery/) | Compares ways of grouping the sources into agendas, and draws the post's charts |
+| [`draft-pipeline/`](draft-pipeline/) | Files each source under an agenda, scores its importance and exports a draft for people to edit |
+| [`assemble-post/`](assemble-post/) | Holds the edited text and combines it into the full post |
+| [`website/`](website/) | The source of the website |
+| [`archive/`](archive/) | Earlier experiments and notes, kept for reference |
 
-```bash
-# Optional: Helicone API key for LLM observability
-# Required for data extraction pipeline
-HELICONE_API_KEY=your_key_here
+Each folder has its own README with setup and commands. The [Methods page](https://2026.shallowreview.ai/methodology/) explains how sources were chosen.
 
-# Add your LLM provider API keys (e.g., OpenAI, Anthropic)
-OPENAI_API_KEY=your_key_here
-ANTHROPIC_API_KEY=your_key_here
-```
+The code was written for this review and changed as we went, so expect to adapt it rather than run it unchanged. Most steps call the Claude API, which costs money.
+
+## Main data files
+
+| File | Contents |
+|---|---|
+| [`website/public/shallow-review-2026-papers.csv`](website/public/shallow-review-2026-papers.csv) | The papers and posts on the website, with authors, date, agenda and summary |
+| [`assemble-post/shallow-review-2026.md`](assemble-post/shallow-review-2026.md) | The full text as Markdown |
+| [`draft-pipeline/data/taxonomy.yaml`](draft-pipeline/data/taxonomy.yaml) | The taxonomy: 6 parts, 14 areas and 51 agendas |
+| [`draft-pipeline/data/data.db`](draft-pipeline/data/data.db) | All 811 sources the pipeline classified, including those not in the post (SQLite; [schema](draft-pipeline/docs/DATA.md)) |
+
+The website lists 445 papers and posts and the post lists 444. The extra one is [Current Research Threads in Agent Foundations at Resolution](https://www.lesswrong.com/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution).
+
+## The 2025 review
+
+The 2025 data is in [`draft-pipeline/archive/data-2025/`](draft-pipeline/archive/data-2025/):
+
+- [`2025-12-16-draft-post-review/`](draft-pipeline/archive/data-2025/2025-12-16-draft-post-review/) has the final version: `agendas.csv`, `papers.csv`, and the full export as JSON and YAML. The tables are also on Google Sheets: [agendas](https://docs.google.com/spreadsheets/d/1uwqeSkl1fGO7bWbbDdNi5QbJ_Zw_a6HO-XlnO18ohLc/edit?gid=249818450#gid=249818450), [outputs](https://docs.google.com/spreadsheets/d/1uwqeSkl1fGO7bWbbDdNi5QbJ_Zw_a6HO-XlnO18ohLc/edit?gid=803096912#gid=803096912).
+- [`data.db`](draft-pipeline/archive/data-2025/data.db) is the database of collected links, with extracted metadata and classification scores.
+
+The 2025 taxonomy is in [`archive/taxonomy/input/taxonomy-2025.yaml`](archive/taxonomy/input/taxonomy-2025.yaml). See also the [2025 website](https://shallowreview.ai) and the [2025 repository](https://github.com/arb-consulting/shallow-review-2025).
 
 ## License
 
-(To be determined)
-
-
+- **Code:** [MIT License](LICENSE).
+- **Review text, taxonomy, charts and our annotations:** [CC BY 4.0](LICENSE-CONTENT). Please credit "Shallow Review of Technical AI Safety 2026" and link to the post or website.
+- **Third-party material:** paper abstracts, forum posts, Safety Stack data and other work by third parties remain under their original terms. Our licenses don't cover them.

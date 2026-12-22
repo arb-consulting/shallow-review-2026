@@ -3,7 +3,8 @@
 # The pipeline only reads input/, so the site is always built from a known snapshot. Rerun this to update it.
 set -euo pipefail
 cd "$(dirname "$0")"
-REPO=..
+REPO=../..
+ARCHIVE=..
 ARXIV=$REPO/scraping-scripts/arxiv-scraper/results
 mkdir -p input/arxiv-papers-filtered
 
@@ -30,14 +31,14 @@ done
 # LW/AF: the shortlist (Opus's top ~12% of each month's highly relevant posts), plus Jord's scope decisions and the
 # author -> org roster
 copy "$REPO/scraping-scripts/AF-and-LW-scraper/results/shortlisted/2026/lw-posts-shortlisted.csv" input/lw-posts-shortlisted.csv
-copy "$REPO/jord-facets/scope_overrides.json" input/lw-scope-overrides.json
-copy "$REPO/jord-facets/roster.json" input/lw-roster.json
+copy "$ARCHIVE/jord-facets/scope_overrides.json" input/lw-scope-overrides.json
+copy "$ARCHIVE/jord-facets/roster.json" input/lw-roster.json
 # Safety Stack: dataset documents none of the scrapes had, rated relevant by the arXiv filter (safety-stack/README.md)
-copy "$REPO/safety-stack/output/filtered-sources.csv" input/safety-stack-filtered.csv
+copy "$ARCHIVE/safety-stack/output/filtered-sources.csv" input/safety-stack-filtered.csv
 # Org sources: input/lenz-org-sources.md is added by hand; turn it into a CSV
 uv run python src/parse_lenz_orgs.py
 # Last year's agendas (the copy in taxonomy/input is the one tracked in git)
-copy "$REPO/taxonomy/input/taxonomy-2025.yaml" input/taxonomy-2025.yaml
+copy "$ARCHIVE/taxonomy/input/taxonomy-2025.yaml" input/taxonomy-2025.yaml
 
 date -u +"%Y-%m-%dT%H:%M:%SZ" > input/SYNCED_AT
 echo "Done ($(cat input/SYNCED_AT))"

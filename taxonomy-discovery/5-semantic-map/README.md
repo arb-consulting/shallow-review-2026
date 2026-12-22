@@ -1,6 +1,6 @@
 # Semantic map
 
-An interactive 2D map of the 502 sources selected by facets-shared (`facets-shared/data/6-selected.json`), in the
+An interactive 2D map of the 502 sources selected by facets-shared (`archive/facets-shared/data/6-selected.json`), in the
 style of [jdunbar.net's safety map](https://jdunbar.net/pages/safety_map/). Each dot is a source; nearby dots have
 similar titles and abstracts. Hue is the top-level group, shade is the cluster within it.
 

@@ -116,7 +116,7 @@ AI control is now an agenda at frontier AI labs. Google DeepMind published an [A
 
 # Taxonomy
 
-![2026 taxonomy](../taxonomy-discovery/results/area-bubbles.png)
+![2026 taxonomy](../taxonomy-discovery/results/listed/area-bubbles.png)
 
 ---
 
@@ -124,7 +124,7 @@ AI control is now an agenda at frontier AI labs. Google DeepMind published an [A
 
 *How training (data, fine-tuning, RL, written targets) determines what models learn, want and are, and methods that use training to make them aligned.*
 
-![Training aligned models: agendas](../taxonomy-discovery/results/part-bubbles-1.png)
+![Training aligned models: agendas](../taxonomy-discovery/results/listed/part-bubbles-1.png)
 
 
 ---
@@ -448,7 +448,7 @@ AI control is now an agenda at frontier AI labs. Google DeepMind published an [A
 
 *Finding out what a model is, knows and would do - interpretability, evaluations and audits.*
 
-![Understanding models: agendas](../taxonomy-discovery/results/part-bubbles-2.png)
+![Understanding models: agendas](../taxonomy-discovery/results/listed/part-bubbles-2.png)
 
 
 ---
@@ -763,7 +763,7 @@ AI control is now an agenda at frontier AI labs. Google DeepMind published an [A
 
 *Overseeing and securing models and agents in use, against threats from the model itself or from outside attackers.*
 
-![Deploying models safely: agendas](../taxonomy-discovery/results/part-bubbles-3.png)
+![Deploying models safely: agendas](../taxonomy-discovery/results/listed/part-bubbles-3.png)
 
 
 ---
@@ -1080,7 +1080,7 @@ AI control is now an agenda at frontier AI labs. Google DeepMind published an [A
 
 *Using AI to supervise AI and to do alignment research.*
 
-![Make AI solve it: agendas](../taxonomy-discovery/results/part-bubbles-4.png)
+![Make AI solve it: agendas](../taxonomy-discovery/results/listed/part-bubbles-4.png)
 
 
 ---
@@ -1136,7 +1136,7 @@ AI control is now an agenda at frontier AI labs. Google DeepMind published an [A
 
 *Theoretical agendas aimed at understanding agents and safety from first principles, and designs whose safety is meant to follow from their construction.*
 
-![Theory & safety by construction: agendas](../taxonomy-discovery/results/part-bubbles-5.png)
+![Theory & safety by construction: agendas](../taxonomy-discovery/results/listed/part-bubbles-5.png)
 
 
 ---
@@ -1269,7 +1269,7 @@ AI control is now an agenda at frontier AI labs. Google DeepMind published an [A
 
 *Interacting agents, real-world evidence and strategy.*
 
-![The wider picture: agendas](../taxonomy-discovery/results/part-bubbles-6.png)
+![The wider picture: agendas](../taxonomy-discovery/results/listed/part-bubbles-6.png)
 
 
 ---

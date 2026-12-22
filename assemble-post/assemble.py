@@ -1,6 +1,6 @@
 """Assemble the 2026 shallow review from the editorial and the pipeline draft.
 
-The output follows the outline of the 2025 post (documents/shallow-review-2025.md):
+The output follows the outline of the 2025 post (archive/documents/shallow-review-2025.md):
 title and links, the editorial (introduction and the year in brief), the main post
 (taxonomy and agenda sections), then the closing sections in sections/ (agendas without
 public outputs, graveyard, methods, other reviews), in filename order.
@@ -96,12 +96,12 @@ def main() -> None:
     parser.add_argument("--editorial", type=Path, default=HERE / "editorial.md")
     parser.add_argument("--draft", type=Path, default=HERE / "draft-2026-v5.md")
     parser.add_argument("--sections", type=Path, default=SECTIONS_DIR, help="Folder of closing sections (default: sections/)")
-    parser.add_argument("--part-charts", default="../taxonomy-discovery/results/part-bubbles-{n}.png",
+    parser.add_argument("--part-charts", default="../taxonomy-discovery/results/listed/part-bubbles-{n}.png",
                         help="Chart under each part heading, with {n} for the part number (default: the charts from "
-                             "taxonomy-discovery/bubble_chart_parts.py; pass '' for none)")
-    parser.add_argument("--image", default="../taxonomy-discovery/results/area-bubbles.png",
+                             "taxonomy-discovery/charts_from_post.py; pass '' for none)")
+    parser.add_argument("--image", default="../taxonomy-discovery/results/listed/area-bubbles.png",
                         help="Taxonomy chart, relative to the output (default: the 14-area chart from "
-                             "taxonomy-discovery/bubble_chart_areas.py; pass '' for the draft's per-agenda chart)")
+                             "taxonomy-discovery/charts_from_post.py; pass '' for the draft's per-agenda chart)")
     parser.add_argument("--docx", action="store_true", help="Also write a .docx with pandoc, for Google Docs")
     parser.add_argument("-o", "--output", type=Path, default=HERE / "shallow-review-2026.md")
     args = parser.parse_args()

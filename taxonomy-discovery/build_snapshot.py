@@ -24,7 +24,7 @@ REPO = ROOT.parent
 LINKS = REPO / "draft-pipeline" / "data" / "sources-links"
 ARXIV_SHORTLIST = REPO / "scraping-scripts/arxiv-scraper/results/shortlisted/2026/arxiv-papers-shortlisted.csv"
 LW_SHORTLIST = REPO / "scraping-scripts/AF-and-LW-scraper/results/shortlisted/2026/lw-posts-shortlisted.csv"
-FACETS_ITEMS = [REPO / "facets-shared/data/1-items.jsonl", REPO / "facets-shared/data/2-items-deduped.jsonl"]
+FACETS_ITEMS = [REPO / "archive/facets-shared/data/1-items.jsonl", REPO / "archive/facets-shared/data/2-items-deduped.jsonl"]
 
 
 def clean(text) -> str:

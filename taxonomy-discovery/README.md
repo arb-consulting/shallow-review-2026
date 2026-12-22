@@ -1,7 +1,12 @@
 # Taxonomy discovery
 
-Three automated ways of building a two-level taxonomy for the 2026 shallow review, all scored the same way so they
-can be compared. Each method is self-contained: either LLM-only or embedding-only, with no hybrids.
+Six ways of building a taxonomy for the 2026 shallow review, all scored the same way so they can be compared, plus the
+scripts that draw the post's charts.
+
+**The result:** the review's taxonomy (6 parts, 14 areas and 51 agendas) was put together by hand from these methods,
+as described in [`combined-taxonomy.md`](combined-taxonomy.md). The final version is in
+[`../draft-pipeline/data/taxonomy.yaml`](../draft-pipeline/data/taxonomy.yaml). The method comparison below used the
+624 sources collected by 13 November 2026.
 
 | Folder | Method | How items get grouped |
 |---|---|---|
@@ -17,7 +22,7 @@ embedding similarity. In both, Claude only *names* the clusters at the end; it d
 
 ## Running it
 
-From this folder, with `ANTHROPIC_API_KEY` set (or in `.env` here; otherwise the key in `taxonomy/.env` or
+From this folder, with `ANTHROPIC_API_KEY` set (or in `.env` here; otherwise the key in `archive/taxonomy/.env` or
 `draft-pipeline/.env` is used):
 
 ```bash
@@ -55,6 +60,19 @@ Each method writes to its own `output/`:
 - `clusters.json`: the taxonomy and each item's category, in the shared format described in `shared/taxonomy.py`
 - `clusters.md`: every category with all member titles
 - `neighbours.json` (methods 2 and 3): each item's neighbour list; `history.json` (method 1): each refinement round
+
+## The post's charts
+
+`charts_from_post.py` draws the map, the overview chart and the six part charts, counting only the papers and posts
+listed in the post. It is free (no Claude calls):
+
+```bash
+uv run python charts_from_post.py   # writes results/listed/
+```
+
+It reuses `bubble_chart_areas.py`, `bubble_chart_parts.py` and `hero_field_map.py`. Run on their own, those count all
+811 sources the pipeline classified. The committed charts match the published post, which lists 444 sources;
+`shallow-review-2026.md` has one more, which is only on the website.
 
 ## Input
 

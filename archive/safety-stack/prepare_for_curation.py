@@ -11,7 +11,7 @@ The dataset withholds abstracts, so they are fetched:
 - blogs, posts, system cards and anything still missing: the quotes the dataset includes for each document
 
 Uses the scraping-scripts environment (it imports the scraper's helpers). From the repo root:
-    uv run --project scraping-scripts python safety-stack/prepare_for_curation.py
+    uv run --project scraping-scripts python archive/safety-stack/prepare_for_curation.py
 """
 
 import os
@@ -25,7 +25,7 @@ import pandas as pd
 import requests
 
 HERE = Path(__file__).resolve().parent
-SCRAPER_SRC = HERE.parent / "scraping-scripts/arxiv-scraper/src"
+SCRAPER_SRC = HERE.parents[1] / "scraping-scripts/arxiv-scraper/src"
 sys.path.insert(0, str(SCRAPER_SRC))
 from semantic_scholar import add_semantic_scholar_columns, citations_per_month, top_author, venue  # noqa: E402
 

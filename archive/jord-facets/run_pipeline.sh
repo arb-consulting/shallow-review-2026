@@ -4,15 +4,15 @@
 # and tags that were corrected in review stay frozen (patches are re-applied on top).
 #
 # Prerequisites
-#   - Stephen's LW scrape is up to date: run steps 1-2 of ../scraping-scripts/AF-and-LW-scraper first
+#   - Stephen's LW scrape is up to date: run steps 1-2 of ../../scraping-scripts/AF-and-LW-scraper first
 #     (scrape_forum_posts.py, filter_forum_posts.py), or pass --scrape to do it here.
 #   - ANTHROPIC_API_KEY is set (or in .env in this folder).
 #   - Python with: anthropic pyyaml   (the scrape step needs that folder's own deps, via uv)
 #
 # Usage (from anywhere):
-#   ./jord-facets/run_pipeline.sh            # tag new notable posts, rebuild everything
-#   ./jord-facets/run_pipeline.sh --scrape   # also re-scrape LW and re-run Stephen's relevance filter first
-#   ./jord-facets/run_pipeline.sh --offline  # no API calls: just re-apply patches/rules and rebuild outputs
+#   ./archive/jord-facets/run_pipeline.sh            # tag new notable posts, rebuild everything
+#   ./archive/jord-facets/run_pipeline.sh --scrape   # also re-scrape LW and re-run Stephen's relevance filter first
+#   ./archive/jord-facets/run_pipeline.sh --offline  # no API calls: just re-apply patches/rules and rebuild outputs
 #
 # Outputs
 #   data/5-tags-final.jsonl     all tags (one JSON object per post, `pp` lists rule changes)
@@ -28,9 +28,9 @@ cd "$(dirname "$0")"
 [ -f .env ] && set -a && . ./.env && set +a
 
 PY=${PYTHON:-python3}
-SCRAPER=../scraping-scripts/AF-and-LW-scraper
+SCRAPER=../../scraping-scripts/AF-and-LW-scraper
 R=$SCRAPER/results
-T=../draft-pipeline/data/taxonomy.yaml
+T=../../draft-pipeline/data/taxonomy.yaml
 AS_OF=${AS_OF:-$(date +%F)}
 OFFLINE=0
 for arg in "$@"; do

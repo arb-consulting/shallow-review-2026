@@ -8,7 +8,7 @@
 draft-pipeline/data/data-before-*.db
 
 # Safety Stack caches and SQLite temporary files
-safety-stack/data-2026/.llm_cache/
-safety-stack/data-2026/scraped/
+archive/safety-stack/data-2026/.llm_cache/
+archive/safety-stack/data-2026/scraped/
 *.db-shm
 *.db-wal
