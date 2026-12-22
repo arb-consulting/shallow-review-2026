@@ -1,6 +1,6 @@
 # Shallow review of technical AI safety, 2026
 
-Stephen McAleese, Jord Nguyen, Lenz Dagohoy, Boden Moraski, Gavin Leech
+Stephen McAleese, Lenz Dagohoy, Jord Nguyen, Boden Moraski, Tomáš Gavenčiak, Gavin Leech
 
 [**Website**](https://2026.shallowreview.ai)   ·   [**Data**](https://2026.shallowreview.ai/shallow-review-2026-papers.csv)   ·   [**Repo**](https://github.com/smcaleese/shallow-review-2026)
 
@@ -1476,10 +1476,6 @@ We only use public information: papers and posts, not Google Docs, tweets or Dis
   * Average case
   * Pessimistic case
   * Worst case
-
-# Acknowledgments
-
-Thanks to Gavin Leech and Tomáš Gavenčiak for feedback on the editorial and for helping with the project.
 
 # Appendix: Other reviews and taxonomies
 

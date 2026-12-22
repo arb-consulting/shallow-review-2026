@@ -127,7 +127,7 @@ const [authors, linkBar, ...intro] = getText("Shallow review").split(/\n{2,}/);
 assert(linkBar.startsWith("[**Website**]"), "The post's header has changed: update convert-draft.js");
 
 const pages = {
-  about: `${intro.join("\n\n")}\n\n## Authors\n\n${authors}\n\n## Acknowledgments\n\n${getText("Acknowledgments")}`,
+  about: `${intro.join("\n\n")}\n\n## Authors\n\n${authors}`,
   editorial: getText("Editorial"),
   methods: `${getText("Methods")}\n\n## Other reviews and taxonomies\n\n${getText("Appendix")}`,
   inactive: getText("Agendas without public outputs"),
