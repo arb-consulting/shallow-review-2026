@@ -1,10 +1,10 @@
-This is the fourth annual review of what is going on in technical AI safety. You could stop reading here and instead explore the data on the [shallow review website](https://2026.shallowreview.ai).
+This is the fourth annual review of what is going on in technical AI safety. You could stop reading here and instead explore the data on the [shallow review website](https://2026.shallowreview.ai/).
 
 Here, "AI safety" specifically means technical AI work intended to prevent future AI systems from having a large unintended negative effect on the world covering topics such as AI alignment, control, monitoring, scalable oversight, and evaluations.
 
-It is shallow in the sense that 1) we are not specialists in almost any of it and 2) we only spent a couple of hours on each agenda. Still, we scraped and screened much of this year's arXiv papers and all LessWrong and Alignment Forum posts on alignment though we capped the total number of entries in this post to about 500 to keep it readable.
+It is shallow in the sense that 1) we are not specialists in almost any of it and 2) we only spent a couple of hours on each agenda. Still, we scraped and screened many of this year's arXiv papers and all LessWrong and Alignment Forum posts on alignment though we capped the total number of entries in this post to about 450 to keep it readable.
 
-Like last year, this year’s post is substantially a list of lists, structuring about 400 papers and posts into 51 agendas.
+Like last year, this year’s post is substantially a list of lists, structuring about 450 papers and posts into 51 agendas.
 
 This year we chose six meta-agendas to organize the rest of the sub-agendas: training aligned models, understanding models, deploying models safely, make AI solve it, theory & safety by construction, and the wider picture.
 

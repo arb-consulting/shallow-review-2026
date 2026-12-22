@@ -266,6 +266,10 @@
             [Shallow Beliefs: Synthetic document finetuning does not inoculate against emergent misalignment from reward
             hacking](https://arxiv.org/abs/2609.14998)
           papers:
+            - title: An update on inoculation prompting
+              url: https://alignment.anthropic.com/training/removing-inoculation-prompting/
+              authors: Scott Emmons, Richard Qi, Monte MacDiarmid et al.
+              date: '2026-12-21'
             - title: Inoculation Adapters Improve Upon Inoculation Prompting
               url: https://lesswrong.com/posts/qd3qhxgEmQAXR2ZK5/inoculation-adapters-improve-upon-inoculation-prompting
               authors: Maxime Riché, Daniel Tan, Vili Kohonen et al.
@@ -386,6 +390,10 @@
             [Hair-Trigger Alignment: Black-Box Evaluation Cannot Guarantee Post-Update
             Alignment](https://arxiv.org/abs/2601.22313)
           papers:
+            - title: Sharing our current approach to aligning Claude
+              url: https://www.anthropic.com/research/aligning-claude
+              authors: Anthropic
+              date: '2026-12-21'
             - title: Teaching Claude Why
               url: https://alignment.anthropic.com/2026/teaching-claude-why
               authors: Jonathan Kutasov, Adam Jermyn
@@ -835,10 +843,6 @@
               url: https://arxiv.org/abs/2609.12651
               authors: Kazusato Oko, Annie Ulichney, Nika Haghtalab et al.
               date: '2026-09-11'
-            - title: 'Full-Stack Alignment: Co-Aligning AI and Institutions with Thick Models of Value'
-              url: https://arxiv.org/abs/2512.03399
-              authors: Joe Edelman, Tan Zhi-Xuan, Ryan Lowe et al.
-              date: '2025-12-03'
             - title: AI Alignment From Social Choice Perspectives
               url: https://arxiv.org/abs/2606.21550
               authors: Daniel Halpern, Evi Micha, Ariel D. Procaccia et al.
@@ -1300,6 +1304,14 @@
               url: https://arxiv.org/abs/2604.24618
               authors: Robert Kirk, Alexandra Souly, Kai Fronsdal et al.
               date: '2026-04-27'
+            - title: Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding
+              url: https://lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize
+              authors: Axel Højmark, Jannes Elstner
+              date: '2026-12-17'
+            - title: Reinforcing long-term AI R&D decision-making can make models covertly resist correction
+              url: https://lesswrong.com/posts/HLavzhxX33bJ7rroD/reinforcing-long-term-ai-r-and-d-decision-making-can-make
+              authors: Jannes Elstner, Felix Hofstätter, Nevan Wichers et al.
+              date: '2026-12-17'
         - id: evaluation_awareness
           name: Situational & evaluation awareness
           summary: >-
@@ -1411,6 +1423,10 @@
             months](https://lesswrong.com/posts/ChixHL6AcaRgeHkp9/from-overeliciting-to-undereliciting-llm-propensities-in),
             [Our Most Aligned Model Yet](https://lesswrong.com/posts/Zu5wmhtxJCfrXQY8H/our-most-aligned-model-yet)
           papers:
+            - title: Anthropic’s alignment evaluations
+              url: https://alignment.anthropic.com/training/evaluations/
+              authors: Anthropic
+              date: '2026-12-21'
             - title: Predicting LLM Safety Before Release by Simulating Deployment
               url: https://arxiv.org/abs/2607.07184
               authors: Marcus Williams, Hannah Sheahan, Cameron Raymond et al.
@@ -1989,6 +2005,12 @@
               url: https://redwoodresearch.org/blog/openai-cot
               authors: Buck Shlegeris
               date: '2026-05-07'
+            - title: >-
+                To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM
+                Judges
+              url: https://arxiv.org/abs/2612.29341
+              authors: Adam Karvonen, Johannes Treutlein, Jan Betley et al.
+              date: '2026-12-17'
         - id: cot_faithfulness
           name: Measuring & improving faithfulness
           summary: >-
@@ -2152,6 +2174,10 @@
               url: https://arxiv.org/abs/2610.27735
               authors: Kaiwen Zhou, Udari Madhushani Sehwag
               date: '2026-10-20'
+            - title: Containing Rogue AI Swarms with Defender Agents
+              url: https://arxiv.org/abs/2612.18956
+              authors: Reworr, Sree Sharvesh, Sid Black et al.
+              date: '2026-12-11'
         - id: monitors
           name: Monitors
           summary: >-
@@ -2224,6 +2250,14 @@
               url: https://arxiv.org/abs/2605.29601
               authors: Aditya Sinha, Akshat Naik, Victor Gillioz et al.
               date: '2026-05-28'
+            - title: Measuring AI Abilities to Conceal and Detect Off Task Actions
+              url: https://arxiv.org/abs/2612.25063
+              authors: Neev Parikh, Bruce W. Lee, Thomas Broadley et al.
+              date: '2026-12-15'
+            - title: Control evals are pretty cursed
+              url: https://lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed
+              authors: Charlie Griffin
+              date: '2026-12-18'
         - id: red_teaming_monitors
           name: Red-teaming monitors & control protocols
           summary: >-
@@ -2687,6 +2721,10 @@
               url: https://arxiv.org/abs/2605.04356
               authors: Christine Ye, Joe Benton
               date: '2026-05-05'
+            - title: Obstacles to Scalable Oversight
+              url: https://lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1
+              authors: Geoffrey Irving, yams
+              date: '2026-12-16'
         - id: automated_alignment_research
           name: Automated alignment research
           summary: >-
@@ -2756,7 +2794,7 @@
           seeAlso:
             - corrigibility_theory
             - natural_abstractions
-          approach: alignment-engineering
+          approach: misalignment-science
           targetCase: worst-case
           people:
             - Vanessa Kosoy
@@ -2806,7 +2844,8 @@
               authors: Alex Kastner
               date: '2026-09-30'
             - title: Current Research Threads in Agent Foundations at Resolution
-              url: https://www.lesswrong.com/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution
+              url: >-
+                https://www.lesswrong.com/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution
               authors: SamEisenstat, Scott Garrabrant, abramdemski et al.
               date: '2026-12-16'
         - id: corrigibility_theory
@@ -2897,7 +2936,7 @@
           seeAlso:
             - interp_methods_and_tools
             - agent_foundations
-          approach: alignment-engineering
+          approach: misalignment-science
           targetCase: worst-case
           people:
             - Jacob Hilton
@@ -2949,7 +2988,7 @@
             - internals_as_training_signals
             - corrigibility_theory
             - agent_foundations
-          approach: alignment-engineering
+          approach: misalignment-science
           targetCase: pessimistic-case
           people:
             - Steve Byrnes
@@ -2969,6 +3008,10 @@
               url: https://lesswrong.com/posts/rreDwHXgnhEDKxkro/new-version-of-intro-to-brain-like-agi-safety
               authors: Steve Byrnes
               date: '2026-01-23'
+            - title: 'My AGI safety research: 2026 review, ’27 plans'
+              url: https://lesswrong.com/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans
+              authors: Steve Byrnes
+              date: '2026-12-04'
         - id: scientist_ai
           name: Scientist AI & non-agentic AI
           summary: >-

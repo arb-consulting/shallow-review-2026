@@ -22,7 +22,7 @@ HEADER = """\
 
 Stephen McAleese, Lenz Dagohoy, Jord Nguyen, Boden Moraski, Tomáš Gavenčiak, Gavin Leech
 
-[**Website**](https://2026.shallowreview.ai)   ·   [**Data**](https://2026.shallowreview.ai/shallow-review-2026-papers.csv)   ·   [**Repo**](https://github.com/smcaleese/shallow-review-2026)
+[**Website**](https://2026.shallowreview.ai)   ·   [**Data**](https://2026.shallowreview.ai/shallow-review-2026-papers.csv)   ·   [**Repo**](https://github.com/arb-consulting/shallow-review-2026)
 """
 
 # Closing sections, assembled in filename order: agendas without public outputs, graveyard,
