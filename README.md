@@ -1,8 +1,8 @@
 # Shallow Review of Technical AI Safety 2026 - data and pipelines
 
-> For the [Shallow review 2025 website](https://shallowreview.ai) source code, see the [`arb-consulting/shallow-review-website`](https://github.com/arb-consulting/shallow-review-website/) repository.
+> The source code for the [Shallow Review 2026 website](https://2026.shallowreview.ai) is in the [`website`](website/) directory. For the [2025 website](https://shallowreview.ai), see the [`arb-consulting/shallow-review-website`](https://github.com/arb-consulting/shallow-review-website/) repository.
 
-This is the main repository for the Shallow Review of Technical AI Safety 2025, containing both the data and code of our pipeline, in the hopes that it may be useful to others.
+This is the main repository for the Shallow Review of Technical AI Safety 2026, containing both the data and code of our pipeline, in the hopes that it may be useful to others.
 
 Most of the code and data is stored in the `draft-pipeline` directory, described below. [`scraping-scripts`](scraping-scripts/) contains the scrapers and link collectors for the Alignment Forum / LessWrong and Arxiv.
 
