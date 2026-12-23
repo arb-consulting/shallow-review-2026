@@ -1151,11 +1151,18 @@ AI control is now an agenda at frontier AI labs. Google DeepMind published an [A
 **General approach:** misalignment science  
 **Target case:** worst case  
 **Some names:** Vanessa Kosoy, Richard Ngo, Fernando Rosas, Jessica Taylor, Cole Wyeth, Jeremy Gillen, Anthony DiGiovanni  
-**Critiques:** [Labs’ current alignment plans seem terrible](https://lesswrong.com/posts/xyg3ecpFNuGr5q8Zq/labs-current-alignment-plans-seem-terrible), [What just happened? A retrospective of AI alignment](https://lesswrong.com/posts/9RL9MuGZjzm4q3gKG/what-just-happened-a-retrospective-of-ai-alignment)  
+**Critiques:** [What just happened? A retrospective of AI alignment](https://lesswrong.com/posts/9RL9MuGZjzm4q3gKG/what-just-happened-a-retrospective-of-ai-alignment)  
 **Outputs in 2026:**
 - **[[Paper] Stringological sequence prediction I](https://lesswrong.com/posts/EEvHYKLsq92LmQ78a/paper-stringological-sequence-prediction-i-1)**, *Vanessa Kosoy*, 2026-04-07
-- **[A game theory for foundation models shows new paths to rational cooperation through similarity inference](https://arxiv.org/abs/2608.03958)**, *Alexander Meulemans, Maciej Wołczyk, Marissa A. Weis et al.*, 2026-08-04
+- **[Stringological sequence prediction II: Right-to-left automaticity and related complexity measures](https://arxiv.org/abs/2607.17369)**, *Vanessa Kosoy*, 2026-07-19
+- **[Stringological sequence prediction III: layered ziplines and a tradeoff between efficiency and expressivity](https://arxiv.org/abs/2609.19940)**, *Vanessa Kosoy*, 2026-09-17
+- **[On the Computational Tractability of Robust Bandits](https://arxiv.org/abs/2610.08740)**, *Vanessa Kosoy, Vinayak Pathak*, 2026-10-06
+- **[Efficient Lempel-Ziv Prediction with the Run-Length BWT](https://arxiv.org/abs/2611.01874)**, *Ohad Avnery*, 2026-11-01
+- **[Towards a Theory of Learnability via Debate](https://arxiv.org/abs/2611.17303)**, *Tosca Lechner, Vinayak Pathak, Sivan Sabato et al.*, 2026-11-12
+- **[Copying along Arithmetic Progressions Cannot Simulate Interleaving with Polylogarithmic Loss](https://arxiv.org/abs/2611.20980)**, *Matthias G. Mayer*, 2026-11-16
 - **[The Alignment Problem: Computer Science Meets Analytic Philosophy](https://lesswrong.com/posts/Emp7awtxsYn8MusNq/the-alignment-problem-computer-science-meets-analytic)**, *Vanessa Kosoy*, 2026-10-18
+- **[Desiderata for the Theory of Agents](https://lesswrong.com/posts/sqjti8dxcKSvZJikd/desiderata-for-the-theory-of-agents)**, *Vanessa Kosoy*, 2026-11-04
+- **[A game theory for foundation models shows new paths to rational cooperation through similarity inference](https://arxiv.org/abs/2608.03958)**, *Alexander Meulemans, Maciej Wołczyk, Marissa A. Weis et al.*, 2026-08-04
 - **[Operationalizing FDT](https://lesswrong.com/posts/RyDkpWGLQsCnABE78/operationalizing-fdt)**, *Vivek Hebbar*, 2026-03-13
 - **[A cat-belling problem for FDT](https://lesswrong.com/posts/drteSvhc4fX3Tu9y7/a-cat-belling-problem-for-fdt)**, *Jessica Taylor*, 2026-10-26
 - **[Kimi likes causal decision theory more after RL in twin prisoner's dilemmas](https://lesswrong.com/posts/hfNBEKaStASAYMLiu/kimi-likes-causal-decision-theory-more-after-rl-in-twin-1)**, *oakhu*, 2026-08-15
@@ -1494,7 +1501,7 @@ We only use public information: papers and posts, not Google Docs, tweets or Dis
 
 * **Scoring.** Claude Sonnet rated each item's importance from 0 to 1, mainly on significance, rigor and novelty. The authors' reputation and the attention the work received (citations or karma per month) counted as minor factors.
 
-* **Selection.** For each agenda we kept the items with importance of at least 0.5, at most 10 of them, and at least 3 per agenda. We then edited the lists by hand, adding missed work, removing out-of-scope items and moving misfiled ones. We also dropped duplicates, keeping the paper when a blog or forum post covered the same work. In a final update on 21 December we picked eight more items by hand from the December shortlists, without the classification and scoring steps. The post has 444 links.
+* **Selection.** For each agenda we kept the items with importance of at least 0.5, at most 10 of them, and at least 3 per agenda. We then edited the lists by hand, adding missed work, removing out-of-scope items and moving misfiled ones. We also dropped duplicates, keeping the paper when a blog or forum post covered the same work. In a final update on 21 December we picked eight more items by hand from the December shortlists, without the classification and scoring steps. The post has 452 links.
 
 * **Agenda fields.** Claude drafted each agenda's summary, theory of change, list of names and critiques from its items, and we edited them. Where we found no published critique, we wrote "Not found".
 
