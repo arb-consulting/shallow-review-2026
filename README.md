@@ -41,7 +41,7 @@ The code was written for this review and changed as we went, so expect to adapt 
 | [`draft-pipeline/data/taxonomy.yaml`](draft-pipeline/data/taxonomy.yaml) | The taxonomy: 6 parts, 14 areas and 51 agendas |
 | [`draft-pipeline/data/data.db`](draft-pipeline/data/data.db) | All 811 sources the pipeline classified, including those not in the post (SQLite; [schema](draft-pipeline/docs/DATA.md)) |
 
-The website lists 445 papers and posts and the post lists 444. The extra one is [Current Research Threads in Agent Foundations at Resolution](https://www.lesswrong.com/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution).
+The website and the post both list 452 papers and posts.
 
 ## The 2025 review
 

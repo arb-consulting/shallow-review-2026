@@ -2805,23 +2805,51 @@
             - Jeremy Gillen
             - Anthony DiGiovanni
           critiques: >-
-            [Labs’ current alignment plans seem
-            terrible](https://lesswrong.com/posts/xyg3ecpFNuGr5q8Zq/labs-current-alignment-plans-seem-terrible), [What
-            just happened? A retrospective of AI
+            [What just happened? A retrospective of AI
             alignment](https://lesswrong.com/posts/9RL9MuGZjzm4q3gKG/what-just-happened-a-retrospective-of-ai-alignment)
           papers:
             - title: '[Paper] Stringological sequence prediction I'
               url: https://lesswrong.com/posts/EEvHYKLsq92LmQ78a/paper-stringological-sequence-prediction-i-1
               authors: Vanessa Kosoy
               date: '2026-04-07'
-            - title: A game theory for foundation models shows new paths to rational cooperation through similarity inference
-              url: https://arxiv.org/abs/2608.03958
-              authors: Alexander Meulemans, Maciej Wołczyk, Marissa A. Weis et al.
-              date: '2026-08-04'
+            - title: 'Stringological sequence prediction II: Right-to-left automaticity and related complexity measures'
+              url: https://arxiv.org/abs/2607.17369
+              authors: Vanessa Kosoy
+              date: '2026-07-19'
+            - title: >-
+                Stringological sequence prediction III: layered ziplines and a tradeoff between efficiency and
+                expressivity
+              url: https://arxiv.org/abs/2609.19940
+              authors: Vanessa Kosoy
+              date: '2026-09-17'
+            - title: On the Computational Tractability of Robust Bandits
+              url: https://arxiv.org/abs/2610.08740
+              authors: Vanessa Kosoy, Vinayak Pathak
+              date: '2026-10-06'
+            - title: Efficient Lempel-Ziv Prediction with the Run-Length BWT
+              url: https://arxiv.org/abs/2611.01874
+              authors: Ohad Avnery
+              date: '2026-11-01'
+            - title: Towards a Theory of Learnability via Debate
+              url: https://arxiv.org/abs/2611.17303
+              authors: Tosca Lechner, Vinayak Pathak, Sivan Sabato et al.
+              date: '2026-11-12'
+            - title: Copying along Arithmetic Progressions Cannot Simulate Interleaving with Polylogarithmic Loss
+              url: https://arxiv.org/abs/2611.20980
+              authors: Matthias G. Mayer
+              date: '2026-11-16'
             - title: 'The Alignment Problem: Computer Science Meets Analytic Philosophy'
               url: https://lesswrong.com/posts/Emp7awtxsYn8MusNq/the-alignment-problem-computer-science-meets-analytic
               authors: Vanessa Kosoy
               date: '2026-10-18'
+            - title: Desiderata for the Theory of Agents
+              url: https://lesswrong.com/posts/sqjti8dxcKSvZJikd/desiderata-for-the-theory-of-agents
+              authors: Vanessa Kosoy
+              date: '2026-11-04'
+            - title: A game theory for foundation models shows new paths to rational cooperation through similarity inference
+              url: https://arxiv.org/abs/2608.03958
+              authors: Alexander Meulemans, Maciej Wołczyk, Marissa A. Weis et al.
+              date: '2026-08-04'
             - title: Operationalizing FDT
               url: https://lesswrong.com/posts/RyDkpWGLQsCnABE78/operationalizing-fdt
               authors: Vivek Hebbar

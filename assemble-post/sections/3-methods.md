@@ -38,7 +38,7 @@ We only use public information: papers and posts, not Google Docs, tweets or Dis
 
 * **Scoring.** Claude Sonnet rated each item's importance from 0 to 1, mainly on significance, rigor and novelty. The authors' reputation and the attention the work received (citations or karma per month) counted as minor factors.
 
-* **Selection.** For each agenda we kept the items with importance of at least 0.5, at most 10 of them, and at least 3 per agenda. We then edited the lists by hand, adding missed work, removing out-of-scope items and moving misfiled ones. We also dropped duplicates, keeping the paper when a blog or forum post covered the same work. In a final update on 21 December we picked eight more items by hand from the December shortlists, without the classification and scoring steps. The post has 444 links.
+* **Selection.** For each agenda we kept the items with importance of at least 0.5, at most 10 of them, and at least 3 per agenda. We then edited the lists by hand, adding missed work, removing out-of-scope items and moving misfiled ones. We also dropped duplicates, keeping the paper when a blog or forum post covered the same work. In a final update on 21 December we picked eight more items by hand from the December shortlists, without the classification and scoring steps. The post has 452 links.
 
 * **Agenda fields.** Claude drafted each agenda's summary, theory of change, list of names and critiques from its items, and we edited them. Where we found no published critique, we wrote "Not found".
 
